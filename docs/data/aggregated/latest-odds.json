@@ -1,82 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T04:23:17.266003Z",
+  "lastUpdated": "2026-11-28T19:42:39.063979Z",
   "upcomingMatches": [
-    {
-      "id": "ab87184803a63f7b679f1d12b01c3271",
-      "commenceTime": "2026-11-28T15:00:00Z",
-      "homeTeam": "Man United",
-      "awayTeam": "Brentford",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 2.1,
-        "draw": 3.75,
-        "away": 3.25,
-        "impliedProbHome": 0.476,
-        "impliedProbDraw": 0.267,
-        "impliedProbAway": 0.308
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "0bc17a3c7d8153e72b94688960cc603a",
-      "commenceTime": "2026-11-28T15:00:00Z",
-      "homeTeam": "Leeds",
-      "awayTeam": "Coventry City",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.47,
-        "draw": 4.7,
-        "away": 6.5,
-        "impliedProbHome": 0.68,
-        "impliedProbDraw": 0.213,
-        "impliedProbAway": 0.154
-      },
-      "spread": {
-        "homePoint": -1.5,
-        "awayPoint": 1.5,
-        "byBookmaker": {
-          "mybookieag": -1.5
-        }
-      }
-    },
-    {
-      "id": "9d23f6ad21946dd258869ebc22236cf0",
-      "commenceTime": "2026-11-28T17:30:00Z",
-      "homeTeam": "Ipswich Town",
-      "awayTeam": "Aston Villa",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 3.55,
-        "draw": 3.9,
-        "away": 1.95,
-        "impliedProbHome": 0.282,
-        "impliedProbDraw": 0.256,
-        "impliedProbAway": 0.513
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
     {
       "id": "f45e9062c2f755b977c98d496c22697b",
       "commenceTime": "2026-11-29T12:00:00Z",
@@ -500,5 +424,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 19
+  "totalMatches": 16
 }
