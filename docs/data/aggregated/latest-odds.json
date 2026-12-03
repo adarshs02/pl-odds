@@ -1,33 +1,6 @@
 {
-  "lastUpdated": "2026-12-03T14:44:13.636067Z",
+  "lastUpdated": "2026-12-03T21:53:44.402772Z",
   "upcomingMatches": [
-    {
-      "id": "0c1ccc010b185ada698661a21316696c",
-      "commenceTime": "2026-12-03T20:00:00Z",
-      "homeTeam": "Tottenham",
-      "awayTeam": "Fulham",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.71,
-        "draw": 3.9,
-        "away": 4.6,
-        "impliedProbHome": 0.585,
-        "impliedProbDraw": 0.256,
-        "impliedProbAway": 0.217
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
     {
       "id": "04d179c8e39e54b01cb2a4477a92b5f5",
       "commenceTime": "2026-12-05T12:30:00Z",
@@ -294,5 +267,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 11
+  "totalMatches": 10
 }
