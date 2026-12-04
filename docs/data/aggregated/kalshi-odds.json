@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T14:44:02Z",
+  "lastUpdated": "2026-12-04T20:29:33Z",
   "winnerFutures": [
     {
       "team": "Tottenham",
@@ -112,15 +112,6 @@
   ],
   "top4Futures": [],
   "matchOutcomes": [
-    {
-      "homeTeam": "Tottenham",
-      "awayTeam": "Fulham",
-      "commenceTime": "2026-12-05T20:00:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
     {
       "homeTeam": "Chelsea",
       "awayTeam": "Liverpool",
