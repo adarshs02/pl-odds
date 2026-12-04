@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T21:53:44.295789Z",
+  "lastUpdated": "2026-12-04T11:20:41.462278Z",
   "teams": [
     {
       "name": "Brentford",
@@ -5263,32 +5263,48 @@
           "spread": 0.5,
           "netPerformance": -0.5,
           "cumulativeNetPerformance": 5.5
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Tottenham",
+          "homeAway": "away",
+          "score": "1-1",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": 6.0
         }
       ],
-      "totalNetPerformance": 5.5,
+      "totalNetPerformance": 6.0,
       "totalNetPerformanceByBookmaker": {
         "backfill": 3.5,
         "matchbook": 0.5,
-        "mybookieag": 1.5
+        "mybookieag": 2.0
       },
       "statistics": {
-        "matchesPlayed": 50,
+        "matchesPlayed": 51,
         "wins": 17,
         "losses": 21,
-        "draws": 12,
-        "covers": 27,
+        "draws": 13,
+        "covers": 28,
         "coversByBookmaker": {
           "backfill": 12,
           "matchbook": 2,
-          "mybookieag": 13
+          "mybookieag": 14
         },
-        "avgNetPerformance": 0.11,
-        "winRate": 0.34,
-        "coverRate": 0.54,
+        "avgNetPerformance": 0.12,
+        "winRate": 0.333,
+        "coverRate": 0.549,
         "coverRateByBookmaker": {
-          "backfill": 0.24,
-          "matchbook": 0.04,
-          "mybookieag": 0.26
+          "backfill": 0.235,
+          "matchbook": 0.039,
+          "mybookieag": 0.275
         }
       }
     },
@@ -12037,32 +12053,48 @@
           "spread": -0.5,
           "netPerformance": 1.5,
           "cumulativeNetPerformance": -9.25
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "Fulham",
+          "homeAway": "home",
+          "score": "1-1",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "spread": -0.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": -9.75
         }
       ],
-      "totalNetPerformance": -9.25,
+      "totalNetPerformance": -9.75,
       "totalNetPerformanceByBookmaker": {
         "backfill": 5.0,
         "matchbook": -4.0,
-        "mybookieag": -11.0
+        "mybookieag": -11.5
       },
       "statistics": {
-        "matchesPlayed": 49,
+        "matchesPlayed": 50,
         "wins": 14,
         "losses": 21,
-        "draws": 14,
+        "draws": 15,
         "covers": 21,
         "coversByBookmaker": {
           "backfill": 10,
           "matchbook": 1,
           "mybookieag": 10
         },
-        "avgNetPerformance": -0.19,
-        "winRate": 0.286,
-        "coverRate": 0.429,
+        "avgNetPerformance": -0.2,
+        "winRate": 0.28,
+        "coverRate": 0.42,
         "coverRateByBookmaker": {
-          "backfill": 0.204,
+          "backfill": 0.2,
           "matchbook": 0.02,
-          "mybookieag": 0.204
+          "mybookieag": 0.2
         }
       }
     },
@@ -16926,7 +16958,7 @@
     "matchbook",
     "mybookieag"
   ],
-  "correlation": 0.357,
-  "totalMatches": 509,
+  "correlation": 0.356,
+  "totalMatches": 510,
   "teamsTracked": 23
 }

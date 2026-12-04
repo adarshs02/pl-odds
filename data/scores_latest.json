@@ -10318,5 +10318,25 @@
       }
     ],
     "last_update": "2026-12-03T00:13:44Z"
+  },
+  {
+    "id": "0c1ccc010b185ada698661a21316696c",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-03T20:00:00Z",
+    "completed": true,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Fulham",
+    "scores": [
+      {
+        "name": "Tottenham Hotspur",
+        "score": "1"
+      },
+      {
+        "name": "Fulham",
+        "score": "1"
+      }
+    ],
+    "last_update": "2026-12-04T00:12:52Z"
   }
 ]
