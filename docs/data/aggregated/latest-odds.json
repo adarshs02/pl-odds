@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T20:03:22.903955Z",
+  "lastUpdated": "2026-12-06T03:36:12.098942Z",
   "upcomingMatches": [
     {
       "id": "b8725d38e30dcd0b3f19e689a65387d9",
@@ -97,10 +97,10 @@
         "impliedProbAway": 0.385
       },
       "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
+        "homePoint": 0.5,
+        "awayPoint": -0.5,
         "byBookmaker": {
-          "mybookieag": -0.5
+          "mybookieag": 0.5
         }
       },
       "kalshiOdds": {
