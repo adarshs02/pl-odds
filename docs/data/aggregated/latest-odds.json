@@ -1,87 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T03:36:12.098942Z",
+  "lastUpdated": "2026-12-06T20:03:06.651675Z",
   "upcomingMatches": [
-    {
-      "id": "b8725d38e30dcd0b3f19e689a65387d9",
-      "commenceTime": "2026-12-06T14:00:00Z",
-      "homeTeam": "Everton",
-      "awayTeam": "Fulham",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 2.35,
-        "draw": 3.4,
-        "away": 3.05,
-        "impliedProbHome": 0.426,
-        "impliedProbDraw": 0.294,
-        "impliedProbAway": 0.328
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "e6ead961d2200d2a81bb31c2e3e4b09b",
-      "commenceTime": "2026-12-06T14:00:00Z",
-      "homeTeam": "Newcastle",
-      "awayTeam": "Sunderland",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.8,
-        "draw": 3.75,
-        "away": 4.5,
-        "impliedProbHome": 0.556,
-        "impliedProbDraw": 0.267,
-        "impliedProbAway": 0.222
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "cd691e8b28d5b604d02299341205b52c",
-      "commenceTime": "2026-12-06T16:30:00Z",
-      "homeTeam": "Tottenham",
-      "awayTeam": "Arsenal",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 3.75,
-        "draw": 3.5,
-        "away": 2.0,
-        "impliedProbHome": 0.267,
-        "impliedProbDraw": 0.286,
-        "impliedProbAway": 0.5
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
     {
       "id": "801891db3ea7475f18fd0a6454759397",
       "commenceTime": "2026-12-12T15:00:00Z",
@@ -348,5 +267,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 13
+  "totalMatches": 10
 }
