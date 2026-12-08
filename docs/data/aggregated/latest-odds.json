@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T03:52:44.134138Z",
+  "lastUpdated": "2026-12-08T01:33:34.192524Z",
   "upcomingMatches": [
     {
       "id": "801891db3ea7475f18fd0a6454759397",
@@ -8,12 +8,12 @@
       "awayTeam": "Brentford",
       "h2hOdds": {
         "bookmaker": "DraftKings",
-        "home": 2.5,
-        "draw": 3.55,
-        "away": 2.6,
-        "impliedProbHome": 0.4,
-        "impliedProbDraw": 0.282,
-        "impliedProbAway": 0.385
+        "home": 2.8,
+        "draw": 3.5,
+        "away": 2.4,
+        "impliedProbHome": 0.357,
+        "impliedProbDraw": 0.286,
+        "impliedProbAway": 0.417
       },
       "spread": {
         "homePoint": 0.5,
@@ -35,12 +35,12 @@
       "awayTeam": "Newcastle",
       "h2hOdds": {
         "bookmaker": "DraftKings",
-        "home": 2.95,
-        "draw": 3.55,
-        "away": 2.2,
-        "impliedProbHome": 0.339,
-        "impliedProbDraw": 0.282,
-        "impliedProbAway": 0.455
+        "home": 3.35,
+        "draw": 3.6,
+        "away": 2.05,
+        "impliedProbHome": 0.299,
+        "impliedProbDraw": 0.278,
+        "impliedProbAway": 0.488
       },
       "spread": {
         "homePoint": 0.5,
@@ -62,12 +62,12 @@
       "awayTeam": "Leeds",
       "h2hOdds": {
         "bookmaker": "DraftKings",
-        "home": 1.65,
-        "draw": 4.0,
-        "away": 4.8,
-        "impliedProbHome": 0.606,
-        "impliedProbDraw": 0.25,
-        "impliedProbAway": 0.208
+        "home": 1.8,
+        "draw": 3.8,
+        "away": 4.1,
+        "impliedProbHome": 0.556,
+        "impliedProbDraw": 0.263,
+        "impliedProbAway": 0.244
       },
       "spread": {
         "homePoint": -0.5,
@@ -89,11 +89,11 @@
       "awayTeam": "Chelsea",
       "h2hOdds": {
         "bookmaker": "DraftKings",
-        "home": 1.49,
-        "draw": 4.7,
+        "home": 1.51,
+        "draw": 4.8,
         "away": 5.5,
-        "impliedProbHome": 0.671,
-        "impliedProbDraw": 0.213,
+        "impliedProbHome": 0.662,
+        "impliedProbDraw": 0.208,
         "impliedProbAway": 0.182
       },
       "spread": {
@@ -117,11 +117,11 @@
       "h2hOdds": {
         "bookmaker": "DraftKings",
         "home": 1.57,
-        "draw": 4.1,
-        "away": 5.25,
+        "draw": 4.2,
+        "away": 5.5,
         "impliedProbHome": 0.637,
-        "impliedProbDraw": 0.244,
-        "impliedProbAway": 0.19
+        "impliedProbDraw": 0.238,
+        "impliedProbAway": 0.182
       },
       "spread": {
         "homePoint": -0.5,
@@ -144,11 +144,11 @@
       "h2hOdds": {
         "bookmaker": "DraftKings",
         "home": 1.62,
-        "draw": 4.0,
-        "away": 4.9,
+        "draw": 4.1,
+        "away": 5.0,
         "impliedProbHome": 0.617,
-        "impliedProbDraw": 0.25,
-        "impliedProbAway": 0.204
+        "impliedProbDraw": 0.244,
+        "impliedProbAway": 0.2
       },
       "spread": {
         "homePoint": -0.5,
@@ -170,11 +170,11 @@
       "awayTeam": "Nott'm Forest",
       "h2hOdds": {
         "bookmaker": "DraftKings",
-        "home": 3.05,
-        "draw": 3.2,
+        "home": 3.1,
+        "draw": 3.25,
         "away": 2.35,
-        "impliedProbHome": 0.328,
-        "impliedProbDraw": 0.312,
+        "impliedProbHome": 0.323,
+        "impliedProbDraw": 0.308,
         "impliedProbAway": 0.426
       },
       "spread": {
@@ -197,12 +197,12 @@
       "awayTeam": "Aston Villa",
       "h2hOdds": {
         "bookmaker": "DraftKings",
-        "home": 3.65,
+        "home": 3.55,
         "draw": 3.75,
-        "away": 1.87,
-        "impliedProbHome": 0.274,
+        "away": 1.95,
+        "impliedProbHome": 0.282,
         "impliedProbDraw": 0.267,
-        "impliedProbAway": 0.535
+        "impliedProbAway": 0.513
       },
       "spread": {
         "homePoint": 0.5,
@@ -220,11 +220,11 @@
       "h2hOdds": {
         "bookmaker": "DraftKings",
         "home": 3.2,
-        "draw": 3.65,
-        "away": 2.05,
+        "draw": 3.7,
+        "away": 2.1,
         "impliedProbHome": 0.312,
-        "impliedProbDraw": 0.274,
-        "impliedProbAway": 0.488
+        "impliedProbDraw": 0.27,
+        "impliedProbAway": 0.476
       },
       "spread": {
         "homePoint": 0.5,
@@ -246,12 +246,12 @@
       "awayTeam": "Tottenham",
       "h2hOdds": {
         "bookmaker": "DraftKings",
-        "home": 4.8,
-        "draw": 3.95,
-        "away": 1.65,
-        "impliedProbHome": 0.208,
-        "impliedProbDraw": 0.253,
-        "impliedProbAway": 0.606
+        "home": 4.5,
+        "draw": 3.8,
+        "away": 1.74,
+        "impliedProbHome": 0.222,
+        "impliedProbDraw": 0.263,
+        "impliedProbAway": 0.575
       },
       "spread": {
         "homePoint": 0.5,
@@ -260,6 +260,266 @@
           "mybookieag": 0.5
         }
       }
+    },
+    {
+      "id": "fc73f0c76cc7c7d2a4c371486578dddd",
+      "commenceTime": "2026-12-19T12:30:00Z",
+      "homeTeam": "Brentford",
+      "awayTeam": "Newcastle",
+      "h2hOdds": {
+        "bookmaker": "DraftKings",
+        "home": 1.77,
+        "draw": 4.1,
+        "away": 3.95,
+        "impliedProbHome": 0.565,
+        "impliedProbDraw": 0.244,
+        "impliedProbAway": 0.253
+      },
+      "spread": {
+        "homePoint": -0.5,
+        "awayPoint": 0.5,
+        "byBookmaker": {
+          "mybookieag": -0.5
+        }
+      },
+      "kalshiOdds": {
+        "homeWinProb": 0.0,
+        "drawProb": 0.0,
+        "awayWinProb": 0.0
+      }
+    },
+    {
+      "id": "f5e520d67f4c776f3b24ba967e835d4c",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Coventry City",
+      "h2hOdds": {
+        "bookmaker": "DraftKings",
+        "home": 1.45,
+        "draw": 4.5,
+        "away": 6.5,
+        "impliedProbHome": 0.69,
+        "impliedProbDraw": 0.222,
+        "impliedProbAway": 0.154
+      },
+      "spread": {
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "byBookmaker": {
+          "mybookieag": -1.5
+        }
+      }
+    },
+    {
+      "id": "66284619d2539becc21eabc92bcfdc67",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "homeTeam": "Leeds",
+      "awayTeam": "Fulham",
+      "h2hOdds": {
+        "bookmaker": "DraftKings",
+        "home": 1.87,
+        "draw": 3.6,
+        "away": 3.9,
+        "impliedProbHome": 0.535,
+        "impliedProbDraw": 0.278,
+        "impliedProbAway": 0.256
+      },
+      "spread": {
+        "homePoint": -0.5,
+        "awayPoint": 0.5,
+        "byBookmaker": {
+          "mybookieag": -0.5
+        }
+      },
+      "kalshiOdds": {
+        "homeWinProb": 0.0,
+        "drawProb": 0.0,
+        "awayWinProb": 0.0
+      }
+    },
+    {
+      "id": "071f9e0e91b0a046d4ea64ceb0634310",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "homeTeam": "Man City",
+      "awayTeam": "Hull City",
+      "h2hOdds": {
+        "bookmaker": "DraftKings",
+        "home": 1.17,
+        "draw": 7.5,
+        "away": 12.0,
+        "impliedProbHome": 0.855,
+        "impliedProbDraw": 0.133,
+        "impliedProbAway": 0.083
+      },
+      "spread": {
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "byBookmaker": {
+          "mybookieag": -1.5
+        }
+      }
+    },
+    {
+      "id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+      "commenceTime": "2026-12-19T17:30:00Z",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Tottenham",
+      "h2hOdds": {
+        "bookmaker": "DraftKings",
+        "home": 1.77,
+        "draw": 4.0,
+        "away": 3.9,
+        "impliedProbHome": 0.565,
+        "impliedProbDraw": 0.25,
+        "impliedProbAway": 0.256
+      },
+      "spread": {
+        "homePoint": -0.5,
+        "awayPoint": 0.5,
+        "byBookmaker": {
+          "mybookieag": -0.5
+        }
+      },
+      "kalshiOdds": {
+        "homeWinProb": 0.0,
+        "drawProb": 0.0,
+        "awayWinProb": 0.0
+      }
+    },
+    {
+      "id": "e659a79df5633ddadf312a6330fbc67b",
+      "commenceTime": "2026-12-20T14:00:00Z",
+      "homeTeam": "Brighton",
+      "awayTeam": "Ipswich Town",
+      "h2hOdds": {
+        "bookmaker": "DraftKings",
+        "home": 1.36,
+        "draw": 5.0,
+        "away": 7.5,
+        "impliedProbHome": 0.735,
+        "impliedProbDraw": 0.2,
+        "impliedProbAway": 0.133
+      },
+      "spread": {
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "byBookmaker": {
+          "mybookieag": -1.5
+        }
+      },
+      "kalshiOdds": {
+        "homeWinProb": 0.0,
+        "drawProb": 0.0,
+        "awayWinProb": 0.0
+      }
+    },
+    {
+      "id": "d77966ec6ba0c8de6c15541c939b1485",
+      "commenceTime": "2026-12-20T14:00:00Z",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Crystal Palace",
+      "h2hOdds": {
+        "bookmaker": "DraftKings",
+        "home": 2.05,
+        "draw": 3.4,
+        "away": 3.45,
+        "impliedProbHome": 0.488,
+        "impliedProbDraw": 0.294,
+        "impliedProbAway": 0.29
+      },
+      "spread": {
+        "homePoint": -0.5,
+        "awayPoint": 0.5,
+        "byBookmaker": {
+          "mybookieag": -0.5
+        }
+      },
+      "kalshiOdds": {
+        "homeWinProb": 0.0,
+        "drawProb": 0.0,
+        "awayWinProb": 0.0
+      }
+    },
+    {
+      "id": "4f187b95a94aa710c1110225c05a7313",
+      "commenceTime": "2026-12-20T14:00:00Z",
+      "homeTeam": "Nott'm Forest",
+      "awayTeam": "Everton",
+      "h2hOdds": {
+        "bookmaker": "DraftKings",
+        "home": 2.0,
+        "draw": 3.3,
+        "away": 3.7,
+        "impliedProbHome": 0.5,
+        "impliedProbDraw": 0.303,
+        "impliedProbAway": 0.27
+      },
+      "spread": {
+        "homePoint": -0.5,
+        "awayPoint": 0.5,
+        "byBookmaker": {
+          "mybookieag": -0.5
+        }
+      },
+      "kalshiOdds": {
+        "homeWinProb": 0.0,
+        "drawProb": 0.0,
+        "awayWinProb": 0.0
+      }
+    },
+    {
+      "id": "62a071dd8ec7c330800083b0cec9f74c",
+      "commenceTime": "2026-12-20T16:30:00Z",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Man United",
+      "h2hOdds": {
+        "bookmaker": "DraftKings",
+        "home": 1.44,
+        "draw": 4.6,
+        "away": 6.0,
+        "impliedProbHome": 0.694,
+        "impliedProbDraw": 0.217,
+        "impliedProbAway": 0.167
+      },
+      "spread": {
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
+        "byBookmaker": {
+          "mybookieag": -1.5
+        }
+      },
+      "kalshiOdds": {
+        "homeWinProb": 0.0,
+        "drawProb": 0.0,
+        "awayWinProb": 0.0
+      }
+    },
+    {
+      "id": "99bda48fd8bed04e7157ac15a1b50a9a",
+      "commenceTime": "2026-12-21T20:00:00Z",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Aston Villa",
+      "h2hOdds": {
+        "bookmaker": "DraftKings",
+        "home": 1.95,
+        "draw": 3.75,
+        "away": 3.5,
+        "impliedProbHome": 0.513,
+        "impliedProbDraw": 0.267,
+        "impliedProbAway": 0.286
+      },
+      "spread": {
+        "homePoint": -0.5,
+        "awayPoint": 0.5,
+        "byBookmaker": {
+          "mybookieag": -0.5
+        }
+      },
+      "kalshiOdds": {
+        "homeWinProb": 0.0,
+        "drawProb": 0.0,
+        "awayWinProb": 0.0
+      }
     }
   ],
   "bookmakers": [
@@ -267,5 +527,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 10
+  "totalMatches": 20
 }
