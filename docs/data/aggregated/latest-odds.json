@@ -1,114 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T12:01:20.585190Z",
+  "lastUpdated": "2026-12-13T04:03:28.230186Z",
   "upcomingMatches": [
-    {
-      "id": "801891db3ea7475f18fd0a6454759397",
-      "commenceTime": "2026-12-12T15:00:00Z",
-      "homeTeam": "Fulham",
-      "awayTeam": "Brentford",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 3.0,
-        "draw": 3.55,
-        "away": 2.3,
-        "impliedProbHome": 0.333,
-        "impliedProbDraw": 0.282,
-        "impliedProbAway": 0.435
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "719efb642d4e7a8c77f8eb9bd37e0039",
-      "commenceTime": "2026-12-12T15:00:00Z",
-      "homeTeam": "Ipswich Town",
-      "awayTeam": "Newcastle",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 3.5,
-        "draw": 3.7,
-        "away": 2.05,
-        "impliedProbHome": 0.286,
-        "impliedProbDraw": 0.27,
-        "impliedProbAway": 0.488
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
-      "commenceTime": "2026-12-12T15:00:00Z",
-      "homeTeam": "Liverpool",
-      "awayTeam": "Leeds",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.83,
-        "draw": 3.85,
-        "away": 4.2,
-        "impliedProbHome": 0.546,
-        "impliedProbDraw": 0.26,
-        "impliedProbAway": 0.238
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "6f104e29ae14ebba34d3b1059afbb51b",
-      "commenceTime": "2026-12-12T17:30:00Z",
-      "homeTeam": "Man City",
-      "awayTeam": "Chelsea",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.57,
-        "draw": 4.7,
-        "away": 5.0,
-        "impliedProbHome": 0.637,
-        "impliedProbDraw": 0.213,
-        "impliedProbAway": 0.2
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
     {
       "id": "2c8e89da011b4cea07b855999e1af51d",
       "commenceTime": "2026-12-13T14:00:00Z",
@@ -527,5 +419,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 20
+  "totalMatches": 16
 }
