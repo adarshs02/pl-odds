@@ -10538,5 +10538,85 @@
       }
     ],
     "last_update": "2026-12-06T23:50:35Z"
+  },
+  {
+    "id": "801891db3ea7475f18fd0a6454759397",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-12T15:00:00Z",
+    "completed": true,
+    "home_team": "Fulham",
+    "away_team": "Brentford",
+    "scores": [
+      {
+        "name": "Fulham",
+        "score": "0"
+      },
+      {
+        "name": "Brentford",
+        "score": "2"
+      }
+    ],
+    "last_update": "2026-12-13T00:06:47Z"
+  },
+  {
+    "id": "719efb642d4e7a8c77f8eb9bd37e0039",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-12T15:00:00Z",
+    "completed": true,
+    "home_team": "Ipswich Town",
+    "away_team": "Newcastle United",
+    "scores": [
+      {
+        "name": "Ipswich Town",
+        "score": "0"
+      },
+      {
+        "name": "Newcastle United",
+        "score": "3"
+      }
+    ],
+    "last_update": "2026-12-13T00:06:47Z"
+  },
+  {
+    "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-12T15:00:00Z",
+    "completed": true,
+    "home_team": "Liverpool",
+    "away_team": "Leeds United",
+    "scores": [
+      {
+        "name": "Liverpool",
+        "score": "0"
+      },
+      {
+        "name": "Leeds United",
+        "score": "0"
+      }
+    ],
+    "last_update": "2026-12-13T00:06:47Z"
+  },
+  {
+    "id": "6f104e29ae14ebba34d3b1059afbb51b",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-12T17:30:00Z",
+    "completed": true,
+    "home_team": "Manchester City",
+    "away_team": "Chelsea",
+    "scores": [
+      {
+        "name": "Manchester City",
+        "score": "3"
+      },
+      {
+        "name": "Chelsea",
+        "score": "3"
+      }
+    ],
+    "last_update": "2026-12-13T00:06:47Z"
   }
 ]
