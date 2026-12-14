@@ -10618,5 +10618,105 @@
       }
     ],
     "last_update": "2026-12-13T00:06:47Z"
+  },
+  {
+    "id": "2c8e89da011b4cea07b855999e1af51d",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-13T14:00:00Z",
+    "completed": true,
+    "home_team": "Arsenal",
+    "away_team": "Bournemouth",
+    "scores": [
+      {
+        "name": "Arsenal",
+        "score": "4"
+      },
+      {
+        "name": "Bournemouth",
+        "score": "1"
+      }
+    ],
+    "last_update": "2026-12-14T00:02:31Z"
+  },
+  {
+    "id": "4ca33aecfb8b326b3972b8d72f3ee179",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-13T14:00:00Z",
+    "completed": true,
+    "home_team": "Brighton and Hove Albion",
+    "away_team": "Everton",
+    "scores": [
+      {
+        "name": "Brighton and Hove Albion",
+        "score": "2"
+      },
+      {
+        "name": "Everton",
+        "score": "1"
+      }
+    ],
+    "last_update": "2026-12-14T00:02:31Z"
+  },
+  {
+    "id": "34d1c7380c6c304f12e434c3c87e430f",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-13T14:00:00Z",
+    "completed": true,
+    "home_team": "Sunderland",
+    "away_team": "Nottingham Forest",
+    "scores": [
+      {
+        "name": "Sunderland",
+        "score": "2"
+      },
+      {
+        "name": "Nottingham Forest",
+        "score": "2"
+      }
+    ],
+    "last_update": "2026-12-14T00:02:31Z"
+  },
+  {
+    "id": "df7807df6be2c01cc46b590122c1cd7c",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-13T16:30:00Z",
+    "completed": true,
+    "home_team": "Coventry City",
+    "away_team": "Aston Villa",
+    "scores": [
+      {
+        "name": "Coventry City",
+        "score": "0"
+      },
+      {
+        "name": "Aston Villa",
+        "score": "6"
+      }
+    ],
+    "last_update": "2026-12-14T00:02:31Z"
+  },
+  {
+    "id": "547d4be26857a5298eebdcb3e90b2ffa",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-13T19:00:00Z",
+    "completed": true,
+    "home_team": "Crystal Palace",
+    "away_team": "Manchester United",
+    "scores": [
+      {
+        "name": "Crystal Palace",
+        "score": "2"
+      },
+      {
+        "name": "Manchester United",
+        "score": "1"
+      }
+    ],
+    "last_update": "2026-12-14T00:02:31Z"
   }
 ]
