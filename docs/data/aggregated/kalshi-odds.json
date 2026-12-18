@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T17:46:37Z",
+  "lastUpdated": "2026-12-18T17:30:04Z",
   "winnerFutures": [
     {
       "team": "Tottenham",
@@ -323,6 +323,15 @@
       "homeTeam": "Ipswich Town",
       "awayTeam": "Chelsea",
       "commenceTime": "2027-01-01T20:15:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Leeds",
+      "awayTeam": "Everton",
+      "commenceTime": "2027-01-03T20:00:00Z",
       "homeWinProb": 0.0,
       "drawProb": 0.0,
       "awayWinProb": 0.0,
