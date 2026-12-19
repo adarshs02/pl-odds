@@ -1,104 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T01:46:36.429335Z",
+  "lastUpdated": "2026-12-19T16:43:30.815275Z",
   "upcomingMatches": [
-    {
-      "id": "fc73f0c76cc7c7d2a4c371486578dddd",
-      "commenceTime": "2026-12-19T12:30:00Z",
-      "homeTeam": "Brentford",
-      "awayTeam": "Newcastle",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.95,
-        "draw": 3.85,
-        "away": 3.6,
-        "impliedProbHome": 0.513,
-        "impliedProbDraw": 0.26,
-        "impliedProbAway": 0.278
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "f5e520d67f4c776f3b24ba967e835d4c",
-      "commenceTime": "2026-12-19T15:00:00Z",
-      "homeTeam": "Bournemouth",
-      "awayTeam": "Coventry City",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.39,
-        "draw": 5.0,
-        "away": 8.0,
-        "impliedProbHome": 0.719,
-        "impliedProbDraw": 0.2,
-        "impliedProbAway": 0.125
-      },
-      "spread": {
-        "homePoint": -1.5,
-        "awayPoint": 1.5,
-        "byBookmaker": {
-          "mybookieag": -1.5
-        }
-      }
-    },
-    {
-      "id": "66284619d2539becc21eabc92bcfdc67",
-      "commenceTime": "2026-12-19T15:00:00Z",
-      "homeTeam": "Leeds",
-      "awayTeam": "Fulham",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.8,
-        "draw": 3.75,
-        "away": 4.4,
-        "impliedProbHome": 0.556,
-        "impliedProbDraw": 0.267,
-        "impliedProbAway": 0.227
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "071f9e0e91b0a046d4ea64ceb0634310",
-      "commenceTime": "2026-12-19T15:00:00Z",
-      "homeTeam": "Man City",
-      "awayTeam": "Hull City",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.25,
-        "draw": 6.5,
-        "away": 10.0,
-        "impliedProbHome": 0.8,
-        "impliedProbDraw": 0.154,
-        "impliedProbAway": 0.1
-      },
-      "spread": {
-        "homePoint": -1.5,
-        "awayPoint": 1.5,
-        "byBookmaker": {
-          "mybookieag": -1.5
-        }
-      }
-    },
     {
       "id": "6a21bda9a4928a268d1cf1c325cc4c2e",
       "commenceTime": "2026-12-19T17:30:00Z",
@@ -119,11 +21,6 @@
         "byBookmaker": {
           "mybookieag": -0.5
         }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
       }
     },
     {
@@ -527,5 +424,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 20
+  "totalMatches": 16
 }

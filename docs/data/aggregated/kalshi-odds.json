@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T17:30:04Z",
+  "lastUpdated": "2026-12-19T16:43:18Z",
   "winnerFutures": [
     {
       "team": "Tottenham",
@@ -112,33 +112,6 @@
   ],
   "top4Futures": [],
   "matchOutcomes": [
-    {
-      "homeTeam": "Brentford",
-      "awayTeam": "Newcastle",
-      "commenceTime": "2026-12-21T12:30:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
-    {
-      "homeTeam": "Leeds",
-      "awayTeam": "Fulham",
-      "commenceTime": "2026-12-21T15:00:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
-    {
-      "homeTeam": "Liverpool",
-      "awayTeam": "Tottenham",
-      "commenceTime": "2026-12-21T17:30:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
     {
       "homeTeam": "Brighton",
       "awayTeam": "Ipswich Town",
@@ -332,6 +305,51 @@
       "homeTeam": "Leeds",
       "awayTeam": "Everton",
       "commenceTime": "2027-01-03T20:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Brighton",
+      "awayTeam": "Man United",
+      "commenceTime": "2027-01-04T12:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Arsenal",
+      "awayTeam": "Ipswich Town",
+      "commenceTime": "2027-01-04T15:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Brentford",
+      "awayTeam": "Crystal Palace",
+      "commenceTime": "2027-01-04T15:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Nott'm Forest",
+      "awayTeam": "Fulham",
+      "commenceTime": "2027-01-04T15:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Aston Villa",
+      "commenceTime": "2027-01-04T17:30:00Z",
       "homeWinProb": 0.0,
       "drawProb": 0.0,
       "awayWinProb": 0.0,
