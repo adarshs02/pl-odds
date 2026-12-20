@@ -1,114 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T01:31:29.915928Z",
+  "lastUpdated": "2026-12-20T17:00:05.802466Z",
   "upcomingMatches": [
-    {
-      "id": "e659a79df5633ddadf312a6330fbc67b",
-      "commenceTime": "2026-12-20T14:00:00Z",
-      "homeTeam": "Brighton",
-      "awayTeam": "Ipswich Town",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.31,
-        "draw": 5.5,
-        "away": 9.0,
-        "impliedProbHome": 0.763,
-        "impliedProbDraw": 0.182,
-        "impliedProbAway": 0.111
-      },
-      "spread": {
-        "homePoint": -1.5,
-        "awayPoint": 1.5,
-        "byBookmaker": {
-          "mybookieag": -1.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "d77966ec6ba0c8de6c15541c939b1485",
-      "commenceTime": "2026-12-20T14:00:00Z",
-      "homeTeam": "Sunderland",
-      "awayTeam": "Crystal Palace",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 2.3,
-        "draw": 3.35,
-        "away": 3.1,
-        "impliedProbHome": 0.435,
-        "impliedProbDraw": 0.299,
-        "impliedProbAway": 0.323
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "4f187b95a94aa710c1110225c05a7313",
-      "commenceTime": "2026-12-20T14:00:00Z",
-      "homeTeam": "Nott'm Forest",
-      "awayTeam": "Everton",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 2.15,
-        "draw": 3.35,
-        "away": 3.45,
-        "impliedProbHome": 0.465,
-        "impliedProbDraw": 0.299,
-        "impliedProbAway": 0.29
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "62a071dd8ec7c330800083b0cec9f74c",
-      "commenceTime": "2026-12-20T16:30:00Z",
-      "homeTeam": "Arsenal",
-      "awayTeam": "Man United",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.35,
-        "draw": 5.25,
-        "away": 7.5,
-        "impliedProbHome": 0.741,
-        "impliedProbDraw": 0.19,
-        "impliedProbAway": 0.133
-      },
-      "spread": {
-        "homePoint": -1.5,
-        "awayPoint": 1.5,
-        "byBookmaker": {
-          "mybookieag": -1.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
     {
       "id": "99bda48fd8bed04e7157ac15a1b50a9a",
       "commenceTime": "2026-12-21T20:00:00Z",
@@ -402,5 +294,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 15
+  "totalMatches": 11
 }
