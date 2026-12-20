@@ -1,28 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T16:43:30.815275Z",
+  "lastUpdated": "2026-12-20T01:31:29.915928Z",
   "upcomingMatches": [
-    {
-      "id": "6a21bda9a4928a268d1cf1c325cc4c2e",
-      "commenceTime": "2026-12-19T17:30:00Z",
-      "homeTeam": "Liverpool",
-      "awayTeam": "Tottenham",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.83,
-        "draw": 3.95,
-        "away": 3.95,
-        "impliedProbHome": 0.546,
-        "impliedProbDraw": 0.253,
-        "impliedProbAway": 0.253
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      }
-    },
     {
       "id": "e659a79df5633ddadf312a6330fbc67b",
       "commenceTime": "2026-12-20T14:00:00Z",
@@ -424,5 +402,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 16
+  "totalMatches": 15
 }

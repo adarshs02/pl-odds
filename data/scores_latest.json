@@ -10738,5 +10738,105 @@
       }
     ],
     "last_update": "2026-12-15T03:26:11Z"
+  },
+  {
+    "id": "fc73f0c76cc7c7d2a4c371486578dddd",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-19T12:30:00Z",
+    "completed": true,
+    "home_team": "Brentford",
+    "away_team": "Newcastle United",
+    "scores": [
+      {
+        "name": "Brentford",
+        "score": "1"
+      },
+      {
+        "name": "Newcastle United",
+        "score": "4"
+      }
+    ],
+    "last_update": "2026-12-20T00:03:42Z"
+  },
+  {
+    "id": "f5e520d67f4c776f3b24ba967e835d4c",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "completed": true,
+    "home_team": "Bournemouth",
+    "away_team": "Coventry City",
+    "scores": [
+      {
+        "name": "Bournemouth",
+        "score": "1"
+      },
+      {
+        "name": "Coventry City",
+        "score": "1"
+      }
+    ],
+    "last_update": "2026-12-20T00:03:42Z"
+  },
+  {
+    "id": "66284619d2539becc21eabc92bcfdc67",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "completed": true,
+    "home_team": "Leeds United",
+    "away_team": "Fulham",
+    "scores": [
+      {
+        "name": "Leeds United",
+        "score": "3"
+      },
+      {
+        "name": "Fulham",
+        "score": "0"
+      }
+    ],
+    "last_update": "2026-12-20T00:03:42Z"
+  },
+  {
+    "id": "071f9e0e91b0a046d4ea64ceb0634310",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-19T15:00:00Z",
+    "completed": true,
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "scores": [
+      {
+        "name": "Manchester City",
+        "score": "2"
+      },
+      {
+        "name": "Hull City",
+        "score": "1"
+      }
+    ],
+    "last_update": "2026-12-20T00:03:42Z"
+  },
+  {
+    "id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-19T17:30:00Z",
+    "completed": true,
+    "home_team": "Liverpool",
+    "away_team": "Tottenham Hotspur",
+    "scores": [
+      {
+        "name": "Liverpool",
+        "score": "2"
+      },
+      {
+        "name": "Tottenham Hotspur",
+        "score": "1"
+      }
+    ],
+    "last_update": "2026-12-20T00:03:42Z"
   }
 ]
