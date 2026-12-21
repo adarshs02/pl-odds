@@ -10838,5 +10838,85 @@
       }
     ],
     "last_update": "2026-12-20T00:03:42Z"
+  },
+  {
+    "id": "e659a79df5633ddadf312a6330fbc67b",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-20T14:00:00Z",
+    "completed": true,
+    "home_team": "Brighton and Hove Albion",
+    "away_team": "Ipswich Town",
+    "scores": [
+      {
+        "name": "Brighton and Hove Albion",
+        "score": "4"
+      },
+      {
+        "name": "Ipswich Town",
+        "score": "0"
+      }
+    ],
+    "last_update": "2026-12-20T23:52:45Z"
+  },
+  {
+    "id": "d77966ec6ba0c8de6c15541c939b1485",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-20T14:00:00Z",
+    "completed": true,
+    "home_team": "Sunderland",
+    "away_team": "Crystal Palace",
+    "scores": [
+      {
+        "name": "Sunderland",
+        "score": "2"
+      },
+      {
+        "name": "Crystal Palace",
+        "score": "2"
+      }
+    ],
+    "last_update": "2026-12-20T23:52:45Z"
+  },
+  {
+    "id": "4f187b95a94aa710c1110225c05a7313",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-20T14:00:00Z",
+    "completed": true,
+    "home_team": "Nottingham Forest",
+    "away_team": "Everton",
+    "scores": [
+      {
+        "name": "Nottingham Forest",
+        "score": "2"
+      },
+      {
+        "name": "Everton",
+        "score": "1"
+      }
+    ],
+    "last_update": "2026-12-20T23:52:45Z"
+  },
+  {
+    "id": "62a071dd8ec7c330800083b0cec9f74c",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-20T16:30:00Z",
+    "completed": true,
+    "home_team": "Arsenal",
+    "away_team": "Manchester United",
+    "scores": [
+      {
+        "name": "Arsenal",
+        "score": "3"
+      },
+      {
+        "name": "Manchester United",
+        "score": "2"
+      }
+    ],
+    "last_update": "2026-12-20T23:52:45Z"
   }
 ]

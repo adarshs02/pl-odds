@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:00:05.802466Z",
+  "lastUpdated": "2026-12-21T01:41:07.848764Z",
   "upcomingMatches": [
     {
       "id": "99bda48fd8bed04e7157ac15a1b50a9a",
@@ -178,10 +178,10 @@
         "impliedProbAway": 0.637
       },
       "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
         "byBookmaker": {
-          "mybookieag": 0.5
+          "mybookieag": 1.5
         }
       }
     },

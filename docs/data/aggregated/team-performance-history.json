@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T01:31:29.854667Z",
+  "lastUpdated": "2026-12-21T01:41:07.780873Z",
   "teams": [
     {
       "name": "Hull City",
@@ -2031,32 +2031,48 @@
           "spread": -0.5,
           "netPerformance": 0.5,
           "cumulativeNetPerformance": 13.0
+        },
+        {
+          "date": "2026-12-20",
+          "opponent": "Ipswich Town",
+          "homeAway": "home",
+          "score": "4-0",
+          "result": "W",
+          "spreadsByBookmaker": {
+            "mybookieag": -1.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 2.5
+          },
+          "spread": -1.5,
+          "netPerformance": 2.5,
+          "cumulativeNetPerformance": 15.5
         }
       ],
-      "totalNetPerformance": 13.0,
+      "totalNetPerformance": 15.5,
       "totalNetPerformanceByBookmaker": {
         "backfill": 1.0,
         "matchbook": -2.5,
-        "mybookieag": 12.5
+        "mybookieag": 15.0
       },
       "statistics": {
-        "matchesPlayed": 53,
-        "wins": 22,
+        "matchesPlayed": 54,
+        "wins": 23,
         "losses": 17,
         "draws": 14,
-        "covers": 26,
+        "covers": 27,
         "coversByBookmaker": {
           "backfill": 9,
           "matchbook": 1,
-          "mybookieag": 16
+          "mybookieag": 17
         },
-        "avgNetPerformance": 0.25,
-        "winRate": 0.415,
-        "coverRate": 0.491,
+        "avgNetPerformance": 0.29,
+        "winRate": 0.426,
+        "coverRate": 0.5,
         "coverRateByBookmaker": {
-          "backfill": 0.17,
+          "backfill": 0.167,
           "matchbook": 0.019,
-          "mybookieag": 0.302
+          "mybookieag": 0.315
         }
       }
     },
@@ -3791,32 +3807,48 @@
           "spread": 0.5,
           "netPerformance": 0.5,
           "cumulativeNetPerformance": 11.5
+        },
+        {
+          "date": "2026-12-20",
+          "opponent": "Crystal Palace",
+          "homeAway": "home",
+          "score": "2-2",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "spread": -0.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": 11.0
         }
       ],
-      "totalNetPerformance": 11.5,
+      "totalNetPerformance": 11.0,
       "totalNetPerformanceByBookmaker": {
         "backfill": 15.0,
         "matchbook": -2.5,
-        "mybookieag": -1.0
+        "mybookieag": -1.5
       },
       "statistics": {
-        "matchesPlayed": 53,
+        "matchesPlayed": 54,
         "wins": 17,
         "losses": 20,
-        "draws": 16,
+        "draws": 17,
         "covers": 32,
         "coversByBookmaker": {
           "backfill": 15,
           "matchbook": 2,
           "mybookieag": 15
         },
-        "avgNetPerformance": 0.22,
-        "winRate": 0.321,
-        "coverRate": 0.604,
+        "avgNetPerformance": 0.2,
+        "winRate": 0.315,
+        "coverRate": 0.593,
         "coverRateByBookmaker": {
-          "backfill": 0.283,
-          "matchbook": 0.038,
-          "mybookieag": 0.283
+          "backfill": 0.278,
+          "matchbook": 0.037,
+          "mybookieag": 0.278
         }
       }
     },
@@ -6450,18 +6482,34 @@
           "spread": 0.5,
           "netPerformance": -0.5,
           "cumulativeNetPerformance": 4.0
+        },
+        {
+          "date": "2026-12-20",
+          "opponent": "Nott'm Forest",
+          "homeAway": "away",
+          "score": "1-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "spread": 0.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": 3.5
         }
       ],
-      "totalNetPerformance": 4.0,
+      "totalNetPerformance": 3.5,
       "totalNetPerformanceByBookmaker": {
         "backfill": 0.0,
         "matchbook": 1.5,
-        "mybookieag": 1.0
+        "mybookieag": 0.5
       },
       "statistics": {
-        "matchesPlayed": 53,
+        "matchesPlayed": 54,
         "wins": 17,
-        "losses": 20,
+        "losses": 21,
         "draws": 16,
         "covers": 24,
         "coversByBookmaker": {
@@ -6469,13 +6517,13 @@
           "matchbook": 3,
           "mybookieag": 13
         },
-        "avgNetPerformance": 0.08,
-        "winRate": 0.321,
-        "coverRate": 0.453,
+        "avgNetPerformance": 0.06,
+        "winRate": 0.315,
+        "coverRate": 0.444,
         "coverRateByBookmaker": {
-          "backfill": 0.151,
-          "matchbook": 0.057,
-          "mybookieag": 0.245
+          "backfill": 0.148,
+          "matchbook": 0.056,
+          "mybookieag": 0.241
         }
       }
     },
@@ -7313,17 +7361,33 @@
           "spread": -0.5,
           "netPerformance": 2.5,
           "cumulativeNetPerformance": 3.0
+        },
+        {
+          "date": "2026-12-20",
+          "opponent": "Man United",
+          "homeAway": "home",
+          "score": "3-2",
+          "result": "W",
+          "spreadsByBookmaker": {
+            "mybookieag": -1.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "spread": -1.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": 2.5
         }
       ],
-      "totalNetPerformance": 3.0,
+      "totalNetPerformance": 2.5,
       "totalNetPerformanceByBookmaker": {
         "backfill": 4.0,
         "matchbook": 1.5,
-        "mybookieag": -2.5
+        "mybookieag": -3.0
       },
       "statistics": {
-        "matchesPlayed": 52,
-        "wins": 36,
+        "matchesPlayed": 53,
+        "wins": 37,
         "losses": 6,
         "draws": 10,
         "covers": 24,
@@ -7332,13 +7396,13 @@
           "matchbook": 2,
           "mybookieag": 14
         },
-        "avgNetPerformance": 0.06,
-        "winRate": 0.692,
-        "coverRate": 0.462,
+        "avgNetPerformance": 0.05,
+        "winRate": 0.698,
+        "coverRate": 0.453,
         "coverRateByBookmaker": {
-          "backfill": 0.154,
+          "backfill": 0.151,
           "matchbook": 0.038,
-          "mybookieag": 0.269
+          "mybookieag": 0.264
         }
       }
     },
@@ -9087,32 +9151,48 @@
           "spread": -0.5,
           "netPerformance": -0.5,
           "cumulativeNetPerformance": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "opponent": "Everton",
+          "homeAway": "home",
+          "score": "2-1",
+          "result": "W",
+          "spreadsByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": -0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": 0.5
         }
       ],
-      "totalNetPerformance": 0.0,
+      "totalNetPerformance": 0.5,
       "totalNetPerformanceByBookmaker": {
-        "mybookieag": 6.0,
+        "mybookieag": 6.5,
         "backfill": -8.0,
         "matchbook": 2.0
       },
       "statistics": {
-        "matchesPlayed": 53,
-        "wins": 14,
+        "matchesPlayed": 54,
+        "wins": 15,
         "losses": 22,
         "draws": 17,
-        "covers": 23,
+        "covers": 24,
         "coversByBookmaker": {
-          "mybookieag": 13,
+          "mybookieag": 14,
           "backfill": 7,
           "matchbook": 3
         },
-        "avgNetPerformance": 0.0,
-        "winRate": 0.264,
-        "coverRate": 0.434,
+        "avgNetPerformance": 0.01,
+        "winRate": 0.278,
+        "coverRate": 0.444,
         "coverRateByBookmaker": {
-          "mybookieag": 0.245,
-          "backfill": 0.132,
-          "matchbook": 0.057
+          "mybookieag": 0.259,
+          "backfill": 0.13,
+          "matchbook": 0.056
         }
       }
     },
@@ -10010,255 +10090,6 @@
           "mybookieag": 0.241,
           "backfill": 0.204,
           "matchbook": 0.037
-        }
-      }
-    },
-    {
-      "name": "Ipswich Town",
-      "matchHistory": [
-        {
-          "date": "2026-08-22",
-          "opponent": "Sunderland",
-          "homeAway": "home",
-          "score": "2-1",
-          "result": "W",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.0
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 1.0
-          },
-          "spread": 0.0,
-          "netPerformance": 1.0,
-          "cumulativeNetPerformance": 1.0
-        },
-        {
-          "date": "2026-08-30",
-          "opponent": "Man United",
-          "homeAway": "away",
-          "score": "2-5",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -1.5
-          },
-          "spread": 1.5,
-          "netPerformance": -1.5,
-          "cumulativeNetPerformance": -0.5
-        },
-        {
-          "date": "2026-09-04",
-          "opponent": "Liverpool",
-          "homeAway": "home",
-          "score": "0-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 1.0
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -1.0
-          },
-          "spread": 1.0,
-          "netPerformance": -1.0,
-          "cumulativeNetPerformance": -1.5
-        },
-        {
-          "date": "2026-09-12",
-          "opponent": "Crystal Palace",
-          "homeAway": "away",
-          "score": "3-2",
-          "result": "W",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 1.5
-          },
-          "spread": 0.5,
-          "netPerformance": 1.5,
-          "cumulativeNetPerformance": 0.0
-        },
-        {
-          "date": "2026-09-19",
-          "opponent": "Everton",
-          "homeAway": "away",
-          "score": "0-1",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -0.5
-          },
-          "spread": 0.5,
-          "netPerformance": -0.5,
-          "cumulativeNetPerformance": -0.5
-        },
-        {
-          "date": "2026-10-10",
-          "opponent": "Fulham",
-          "homeAway": "home",
-          "score": "2-1",
-          "result": "W",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 1.5
-          },
-          "spread": 0.5,
-          "netPerformance": 1.5,
-          "cumulativeNetPerformance": 1.0
-        },
-        {
-          "date": "2026-10-17",
-          "opponent": "Man City",
-          "homeAway": "away",
-          "score": "2-3",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "spread": 1.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": 1.5
-        },
-        {
-          "date": "2026-10-23",
-          "opponent": "Nott'm Forest",
-          "homeAway": "home",
-          "score": "1-1",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": 2.0
-        },
-        {
-          "date": "2026-10-31",
-          "opponent": "Hull City",
-          "homeAway": "away",
-          "score": "2-2",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": 2.5
-        },
-        {
-          "date": "2026-11-08",
-          "opponent": "Bournemouth",
-          "homeAway": "home",
-          "score": "1-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -0.5
-          },
-          "spread": 0.5,
-          "netPerformance": -0.5,
-          "cumulativeNetPerformance": 2.0
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "Aston Villa",
-          "homeAway": "home",
-          "score": "2-2",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": 2.5
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "Coventry City",
-          "homeAway": "away",
-          "score": "0-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -1.5
-          },
-          "spread": 0.5,
-          "netPerformance": -1.5,
-          "cumulativeNetPerformance": 1.0
-        },
-        {
-          "date": "2026-12-05",
-          "opponent": "Leeds",
-          "homeAway": "away",
-          "score": "1-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "spread": 1.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": 1.5
-        },
-        {
-          "date": "2026-12-12",
-          "opponent": "Newcastle",
-          "homeAway": "home",
-          "score": "0-3",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -2.5
-          },
-          "spread": 0.5,
-          "netPerformance": -2.5,
-          "cumulativeNetPerformance": -1.0
-        }
-      ],
-      "totalNetPerformance": -1.0,
-      "totalNetPerformanceByBookmaker": {
-        "mybookieag": -1.0
-      },
-      "statistics": {
-        "matchesPlayed": 14,
-        "wins": 3,
-        "losses": 8,
-        "draws": 3,
-        "covers": 8,
-        "coversByBookmaker": {
-          "mybookieag": 8
-        },
-        "avgNetPerformance": -0.07,
-        "winRate": 0.214,
-        "coverRate": 0.571,
-        "coverRateByBookmaker": {
-          "mybookieag": 0.571
         }
       }
     },
@@ -11541,6 +11372,271 @@
           "backfill": 0.211,
           "matchbook": 0.105,
           "mybookieag": 0.184
+        }
+      }
+    },
+    {
+      "name": "Ipswich Town",
+      "matchHistory": [
+        {
+          "date": "2026-08-22",
+          "opponent": "Sunderland",
+          "homeAway": "home",
+          "score": "2-1",
+          "result": "W",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.0
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 1.0
+          },
+          "spread": 0.0,
+          "netPerformance": 1.0,
+          "cumulativeNetPerformance": 1.0
+        },
+        {
+          "date": "2026-08-30",
+          "opponent": "Man United",
+          "homeAway": "away",
+          "score": "2-5",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -1.5
+          },
+          "spread": 1.5,
+          "netPerformance": -1.5,
+          "cumulativeNetPerformance": -0.5
+        },
+        {
+          "date": "2026-09-04",
+          "opponent": "Liverpool",
+          "homeAway": "home",
+          "score": "0-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 1.0
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -1.0
+          },
+          "spread": 1.0,
+          "netPerformance": -1.0,
+          "cumulativeNetPerformance": -1.5
+        },
+        {
+          "date": "2026-09-12",
+          "opponent": "Crystal Palace",
+          "homeAway": "away",
+          "score": "3-2",
+          "result": "W",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "spread": 0.5,
+          "netPerformance": 1.5,
+          "cumulativeNetPerformance": 0.0
+        },
+        {
+          "date": "2026-09-19",
+          "opponent": "Everton",
+          "homeAway": "away",
+          "score": "0-1",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "spread": 0.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": -0.5
+        },
+        {
+          "date": "2026-10-10",
+          "opponent": "Fulham",
+          "homeAway": "home",
+          "score": "2-1",
+          "result": "W",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "spread": 0.5,
+          "netPerformance": 1.5,
+          "cumulativeNetPerformance": 1.0
+        },
+        {
+          "date": "2026-10-17",
+          "opponent": "Man City",
+          "homeAway": "away",
+          "score": "2-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 1.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": 1.5
+        },
+        {
+          "date": "2026-10-23",
+          "opponent": "Nott'm Forest",
+          "homeAway": "home",
+          "score": "1-1",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": 2.0
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Hull City",
+          "homeAway": "away",
+          "score": "2-2",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": 2.5
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Bournemouth",
+          "homeAway": "home",
+          "score": "1-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "spread": 0.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": 2.0
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Aston Villa",
+          "homeAway": "home",
+          "score": "2-2",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": 2.5
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Coventry City",
+          "homeAway": "away",
+          "score": "0-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -1.5
+          },
+          "spread": 0.5,
+          "netPerformance": -1.5,
+          "cumulativeNetPerformance": 1.0
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Leeds",
+          "homeAway": "away",
+          "score": "1-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 1.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": 1.5
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "Newcastle",
+          "homeAway": "home",
+          "score": "0-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -2.5
+          },
+          "spread": 0.5,
+          "netPerformance": -2.5,
+          "cumulativeNetPerformance": -1.0
+        },
+        {
+          "date": "2026-12-20",
+          "opponent": "Brighton",
+          "homeAway": "away",
+          "score": "0-4",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -2.5
+          },
+          "spread": 1.5,
+          "netPerformance": -2.5,
+          "cumulativeNetPerformance": -3.5
+        }
+      ],
+      "totalNetPerformance": -3.5,
+      "totalNetPerformanceByBookmaker": {
+        "mybookieag": -3.5
+      },
+      "statistics": {
+        "matchesPlayed": 15,
+        "wins": 3,
+        "losses": 9,
+        "draws": 3,
+        "covers": 8,
+        "coversByBookmaker": {
+          "mybookieag": 8
+        },
+        "avgNetPerformance": -0.23,
+        "winRate": 0.2,
+        "coverRate": 0.533,
+        "coverRateByBookmaker": {
+          "mybookieag": 0.533
         }
       }
     },
@@ -13558,671 +13654,48 @@
           "spread": -0.5,
           "netPerformance": -1.5,
           "cumulativeNetPerformance": -11.5
+        },
+        {
+          "date": "2026-12-20",
+          "opponent": "Arsenal",
+          "homeAway": "away",
+          "score": "2-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 1.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -11.0
         }
       ],
-      "totalNetPerformance": -11.5,
+      "totalNetPerformance": -11.0,
       "totalNetPerformanceByBookmaker": {
-        "mybookieag": -14.5,
+        "mybookieag": -14.0,
         "backfill": -2.0,
         "matchbook": 4.5
       },
       "statistics": {
-        "matchesPlayed": 53,
+        "matchesPlayed": 54,
         "wins": 22,
-        "losses": 15,
+        "losses": 16,
         "draws": 16,
-        "covers": 21,
+        "covers": 22,
         "coversByBookmaker": {
-          "mybookieag": 11,
+          "mybookieag": 12,
           "backfill": 7,
           "matchbook": 3
         },
-        "avgNetPerformance": -0.22,
-        "winRate": 0.415,
-        "coverRate": 0.396,
+        "avgNetPerformance": -0.2,
+        "winRate": 0.407,
+        "coverRate": 0.407,
         "coverRateByBookmaker": {
-          "mybookieag": 0.208,
-          "backfill": 0.132,
-          "matchbook": 0.057
-        }
-      }
-    },
-    {
-      "name": "Wolves",
-      "matchHistory": [
-        {
-          "date": "2025-08-16",
-          "opponent": "Man City",
-          "homeAway": "home",
-          "score": "0-4",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 1.0
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -3.0
-          },
-          "spread": 1.0,
-          "netPerformance": -3.0,
-          "cumulativeNetPerformance": -3.0
-        },
-        {
-          "date": "2025-08-23",
-          "opponent": "Bournemouth",
-          "homeAway": "away",
-          "score": "0-1",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -0.5
-          },
-          "spread": 0.5,
-          "netPerformance": -0.5,
-          "cumulativeNetPerformance": -3.5
-        },
-        {
-          "date": "2025-08-30",
-          "opponent": "Everton",
-          "homeAway": "home",
-          "score": "2-3",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -0.5
-          },
-          "spread": 0.5,
-          "netPerformance": -0.5,
-          "cumulativeNetPerformance": -4.0
-        },
-        {
-          "date": "2025-09-13",
-          "opponent": "Newcastle",
-          "homeAway": "away",
-          "score": "0-1",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": 0.5
-          },
-          "spread": 1.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -3.5
-        },
-        {
-          "date": "2025-09-20",
-          "opponent": "Leeds",
-          "homeAway": "home",
-          "score": "1-3",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 0.0
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -2.0
-          },
-          "spread": 0.0,
-          "netPerformance": -2.0,
-          "cumulativeNetPerformance": -5.5
-        },
-        {
-          "date": "2025-09-27",
-          "opponent": "Tottenham",
-          "homeAway": "away",
-          "score": "1-1",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "backfill": 1.0
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": 1.0
-          },
-          "spread": 1.0,
-          "netPerformance": 1.0,
-          "cumulativeNetPerformance": -4.5
-        },
-        {
-          "date": "2025-10-05",
-          "opponent": "Brighton",
-          "homeAway": "home",
-          "score": "1-1",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "backfill": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -4.0
-        },
-        {
-          "date": "2025-10-18",
-          "opponent": "Sunderland",
-          "homeAway": "away",
-          "score": "0-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -1.5
-          },
-          "spread": 0.5,
-          "netPerformance": -1.5,
-          "cumulativeNetPerformance": -5.5
-        },
-        {
-          "date": "2025-10-26",
-          "opponent": "Burnley",
-          "homeAway": "home",
-          "score": "2-3",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": -0.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -1.5
-          },
-          "spread": -0.5,
-          "netPerformance": -1.5,
-          "cumulativeNetPerformance": -7.0
-        },
-        {
-          "date": "2025-11-01",
-          "opponent": "Fulham",
-          "homeAway": "away",
-          "score": "0-3",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -2.5
-          },
-          "spread": 0.5,
-          "netPerformance": -2.5,
-          "cumulativeNetPerformance": -9.5
-        },
-        {
-          "date": "2025-11-08",
-          "opponent": "Chelsea",
-          "homeAway": "away",
-          "score": "0-3",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -1.5
-          },
-          "spread": 1.5,
-          "netPerformance": -1.5,
-          "cumulativeNetPerformance": -11.0
-        },
-        {
-          "date": "2025-11-22",
-          "opponent": "Crystal Palace",
-          "homeAway": "home",
-          "score": "0-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -1.5
-          },
-          "spread": 0.5,
-          "netPerformance": -1.5,
-          "cumulativeNetPerformance": -12.5
-        },
-        {
-          "date": "2025-11-30",
-          "opponent": "Aston Villa",
-          "homeAway": "away",
-          "score": "0-1",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": 0.5
-          },
-          "spread": 1.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -12.0
-        },
-        {
-          "date": "2025-12-03",
-          "opponent": "Nott'm Forest",
-          "homeAway": "home",
-          "score": "0-1",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -0.5
-          },
-          "spread": 0.5,
-          "netPerformance": -0.5,
-          "cumulativeNetPerformance": -12.5
-        },
-        {
-          "date": "2025-12-08",
-          "opponent": "Man United",
-          "homeAway": "home",
-          "score": "1-4",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -2.5
-          },
-          "spread": 0.5,
-          "netPerformance": -2.5,
-          "cumulativeNetPerformance": -15.0
-        },
-        {
-          "date": "2025-12-13",
-          "opponent": "Arsenal",
-          "homeAway": "away",
-          "score": "1-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 2.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": 1.5
-          },
-          "spread": 2.5,
-          "netPerformance": 1.5,
-          "cumulativeNetPerformance": -13.5
-        },
-        {
-          "date": "2025-12-20",
-          "opponent": "Brentford",
-          "homeAway": "home",
-          "score": "0-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": -1.5
-          },
-          "spread": 0.5,
-          "netPerformance": -1.5,
-          "cumulativeNetPerformance": -15.0
-        },
-        {
-          "date": "2025-12-27",
-          "opponent": "Liverpool",
-          "homeAway": "away",
-          "score": "1-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "backfill": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": 0.5
-          },
-          "spread": 1.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -14.5
-        },
-        {
-          "date": "2025-12-30",
-          "opponent": "Man United",
-          "homeAway": "away",
-          "score": "1-1",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "backfill": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": 1.5
-          },
-          "spread": 1.5,
-          "netPerformance": 1.5,
-          "cumulativeNetPerformance": -13.0
-        },
-        {
-          "date": "2026-01-03",
-          "opponent": "West Ham",
-          "homeAway": "home",
-          "score": "3-0",
-          "result": "W",
-          "spreadsByBookmaker": {
-            "backfill": 0.0
-          },
-          "netPerformanceByBookmaker": {
-            "backfill": 3.0
-          },
-          "spread": 0.0,
-          "netPerformance": 3.0,
-          "cumulativeNetPerformance": -10.0
-        },
-        {
-          "date": "2026-01-07",
-          "opponent": "Everton",
-          "homeAway": "away",
-          "score": "1-1",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "matchbook": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "matchbook": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -9.5
-        },
-        {
-          "date": "2026-01-18",
-          "opponent": "Newcastle",
-          "homeAway": "home",
-          "score": "0-0",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "matchbook": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "matchbook": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -9.0
-        },
-        {
-          "date": "2026-01-24",
-          "opponent": "Man City",
-          "homeAway": "away",
-          "score": "0-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "matchbook": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "matchbook": -0.5
-          },
-          "spread": 1.5,
-          "netPerformance": -0.5,
-          "cumulativeNetPerformance": -9.5
-        },
-        {
-          "date": "2026-01-31",
-          "opponent": "Bournemouth",
-          "homeAway": "home",
-          "score": "0-2",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "matchbook": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "matchbook": -1.5
-          },
-          "spread": 0.5,
-          "netPerformance": -1.5,
-          "cumulativeNetPerformance": -11.0
-        },
-        {
-          "date": "2026-02-07",
-          "opponent": "Chelsea",
-          "homeAway": "home",
-          "score": "1-3",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "matchbook": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "matchbook": -1.5
-          },
-          "spread": 0.5,
-          "netPerformance": -1.5,
-          "cumulativeNetPerformance": -12.5
-        },
-        {
-          "date": "2026-02-11",
-          "opponent": "Nott'm Forest",
-          "homeAway": "away",
-          "score": "0-0",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -12.0
-        },
-        {
-          "date": "2026-02-18",
-          "opponent": "Arsenal",
-          "homeAway": "home",
-          "score": "2-2",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "mybookieag": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 1.5
-          },
-          "spread": 1.5,
-          "netPerformance": 1.5,
-          "cumulativeNetPerformance": -10.5
-        },
-        {
-          "date": "2026-02-22",
-          "opponent": "Crystal Palace",
-          "homeAway": "away",
-          "score": "0-1",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -0.5
-          },
-          "spread": 0.5,
-          "netPerformance": -0.5,
-          "cumulativeNetPerformance": -11.0
-        },
-        {
-          "date": "2026-02-27",
-          "opponent": "Aston Villa",
-          "homeAway": "home",
-          "score": "2-0",
-          "result": "W",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 2.5
-          },
-          "spread": 0.5,
-          "netPerformance": 2.5,
-          "cumulativeNetPerformance": -8.5
-        },
-        {
-          "date": "2026-03-03",
-          "opponent": "Liverpool",
-          "homeAway": "home",
-          "score": "2-1",
-          "result": "W",
-          "spreadsByBookmaker": {
-            "mybookieag": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 2.5
-          },
-          "spread": 1.5,
-          "netPerformance": 2.5,
-          "cumulativeNetPerformance": -6.0
-        },
-        {
-          "date": "2026-03-16",
-          "opponent": "Brentford",
-          "homeAway": "away",
-          "score": "2-2",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -5.5
-        },
-        {
-          "date": "2026-04-10",
-          "opponent": "West Ham",
-          "homeAway": "away",
-          "score": "0-4",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -3.5
-          },
-          "spread": 0.5,
-          "netPerformance": -3.5,
-          "cumulativeNetPerformance": -9.0
-        },
-        {
-          "date": "2026-04-18",
-          "opponent": "Leeds",
-          "homeAway": "away",
-          "score": "0-3",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -2.5
-          },
-          "spread": 0.5,
-          "netPerformance": -2.5,
-          "cumulativeNetPerformance": -11.5
-        },
-        {
-          "date": "2026-04-25",
-          "opponent": "Tottenham",
-          "homeAway": "home",
-          "score": "0-1",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -0.5
-          },
-          "spread": 0.5,
-          "netPerformance": -0.5,
-          "cumulativeNetPerformance": -12.0
-        },
-        {
-          "date": "2026-05-02",
-          "opponent": "Sunderland",
-          "homeAway": "home",
-          "score": "1-1",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -11.5
-        },
-        {
-          "date": "2026-05-09",
-          "opponent": "Brighton",
-          "homeAway": "away",
-          "score": "0-3",
-          "result": "L",
-          "spreadsByBookmaker": {
-            "mybookieag": 1.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": -1.5
-          },
-          "spread": 1.5,
-          "netPerformance": -1.5,
-          "cumulativeNetPerformance": -13.0
-        },
-        {
-          "date": "2026-05-17",
-          "opponent": "Fulham",
-          "homeAway": "home",
-          "score": "1-1",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -12.5
-        },
-        {
-          "date": "2026-05-24",
-          "opponent": "Burnley",
-          "homeAway": "away",
-          "score": "1-1",
-          "result": "D",
-          "spreadsByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "netPerformanceByBookmaker": {
-            "mybookieag": 0.5
-          },
-          "spread": 0.5,
-          "netPerformance": 0.5,
-          "cumulativeNetPerformance": -12.0
-        }
-      ],
-      "totalNetPerformance": -12.0,
-      "totalNetPerformanceByBookmaker": {
-        "backfill": -10.0,
-        "matchbook": -2.5,
-        "mybookieag": 0.5
-      },
-      "statistics": {
-        "matchesPlayed": 38,
-        "wins": 3,
-        "losses": 24,
-        "draws": 11,
-        "covers": 18,
-        "coversByBookmaker": {
-          "backfill": 8,
-          "matchbook": 2,
-          "mybookieag": 8
-        },
-        "avgNetPerformance": -0.32,
-        "winRate": 0.079,
-        "coverRate": 0.474,
-        "coverRateByBookmaker": {
-          "backfill": 0.211,
-          "matchbook": 0.053,
-          "mybookieag": 0.211
+          "mybookieag": 0.222,
+          "backfill": 0.13,
+          "matchbook": 0.056
         }
       }
     },
@@ -15080,32 +14553,687 @@
           "spread": 0.5,
           "netPerformance": 1.5,
           "cumulativeNetPerformance": -12.0
+        },
+        {
+          "date": "2026-12-20",
+          "opponent": "Sunderland",
+          "homeAway": "away",
+          "score": "2-2",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -11.5
+        }
+      ],
+      "totalNetPerformance": -11.5,
+      "totalNetPerformanceByBookmaker": {
+        "backfill": -2.5,
+        "matchbook": -1.0,
+        "mybookieag": -8.0
+      },
+      "statistics": {
+        "matchesPlayed": 54,
+        "wins": 14,
+        "losses": 25,
+        "draws": 15,
+        "covers": 24,
+        "coversByBookmaker": {
+          "backfill": 9,
+          "matchbook": 3,
+          "mybookieag": 13
+        },
+        "avgNetPerformance": -0.21,
+        "winRate": 0.259,
+        "coverRate": 0.444,
+        "coverRateByBookmaker": {
+          "backfill": 0.167,
+          "matchbook": 0.056,
+          "mybookieag": 0.241
+        }
+      }
+    },
+    {
+      "name": "Wolves",
+      "matchHistory": [
+        {
+          "date": "2025-08-16",
+          "opponent": "Man City",
+          "homeAway": "home",
+          "score": "0-4",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 1.0
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -3.0
+          },
+          "spread": 1.0,
+          "netPerformance": -3.0,
+          "cumulativeNetPerformance": -3.0
+        },
+        {
+          "date": "2025-08-23",
+          "opponent": "Bournemouth",
+          "homeAway": "away",
+          "score": "0-1",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -0.5
+          },
+          "spread": 0.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": -3.5
+        },
+        {
+          "date": "2025-08-30",
+          "opponent": "Everton",
+          "homeAway": "home",
+          "score": "2-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -0.5
+          },
+          "spread": 0.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": -4.0
+        },
+        {
+          "date": "2025-09-13",
+          "opponent": "Newcastle",
+          "homeAway": "away",
+          "score": "0-1",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": 0.5
+          },
+          "spread": 1.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -3.5
+        },
+        {
+          "date": "2025-09-20",
+          "opponent": "Leeds",
+          "homeAway": "home",
+          "score": "1-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 0.0
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -2.0
+          },
+          "spread": 0.0,
+          "netPerformance": -2.0,
+          "cumulativeNetPerformance": -5.5
+        },
+        {
+          "date": "2025-09-27",
+          "opponent": "Tottenham",
+          "homeAway": "away",
+          "score": "1-1",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "backfill": 1.0
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": 1.0
+          },
+          "spread": 1.0,
+          "netPerformance": 1.0,
+          "cumulativeNetPerformance": -4.5
+        },
+        {
+          "date": "2025-10-05",
+          "opponent": "Brighton",
+          "homeAway": "home",
+          "score": "1-1",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "backfill": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -4.0
+        },
+        {
+          "date": "2025-10-18",
+          "opponent": "Sunderland",
+          "homeAway": "away",
+          "score": "0-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -1.5
+          },
+          "spread": 0.5,
+          "netPerformance": -1.5,
+          "cumulativeNetPerformance": -5.5
+        },
+        {
+          "date": "2025-10-26",
+          "opponent": "Burnley",
+          "homeAway": "home",
+          "score": "2-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": -0.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -1.5
+          },
+          "spread": -0.5,
+          "netPerformance": -1.5,
+          "cumulativeNetPerformance": -7.0
+        },
+        {
+          "date": "2025-11-01",
+          "opponent": "Fulham",
+          "homeAway": "away",
+          "score": "0-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -2.5
+          },
+          "spread": 0.5,
+          "netPerformance": -2.5,
+          "cumulativeNetPerformance": -9.5
+        },
+        {
+          "date": "2025-11-08",
+          "opponent": "Chelsea",
+          "homeAway": "away",
+          "score": "0-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -1.5
+          },
+          "spread": 1.5,
+          "netPerformance": -1.5,
+          "cumulativeNetPerformance": -11.0
+        },
+        {
+          "date": "2025-11-22",
+          "opponent": "Crystal Palace",
+          "homeAway": "home",
+          "score": "0-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -1.5
+          },
+          "spread": 0.5,
+          "netPerformance": -1.5,
+          "cumulativeNetPerformance": -12.5
+        },
+        {
+          "date": "2025-11-30",
+          "opponent": "Aston Villa",
+          "homeAway": "away",
+          "score": "0-1",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": 0.5
+          },
+          "spread": 1.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -12.0
+        },
+        {
+          "date": "2025-12-03",
+          "opponent": "Nott'm Forest",
+          "homeAway": "home",
+          "score": "0-1",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -0.5
+          },
+          "spread": 0.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": -12.5
+        },
+        {
+          "date": "2025-12-08",
+          "opponent": "Man United",
+          "homeAway": "home",
+          "score": "1-4",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -2.5
+          },
+          "spread": 0.5,
+          "netPerformance": -2.5,
+          "cumulativeNetPerformance": -15.0
+        },
+        {
+          "date": "2025-12-13",
+          "opponent": "Arsenal",
+          "homeAway": "away",
+          "score": "1-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 2.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": 1.5
+          },
+          "spread": 2.5,
+          "netPerformance": 1.5,
+          "cumulativeNetPerformance": -13.5
+        },
+        {
+          "date": "2025-12-20",
+          "opponent": "Brentford",
+          "homeAway": "home",
+          "score": "0-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": -1.5
+          },
+          "spread": 0.5,
+          "netPerformance": -1.5,
+          "cumulativeNetPerformance": -15.0
+        },
+        {
+          "date": "2025-12-27",
+          "opponent": "Liverpool",
+          "homeAway": "away",
+          "score": "1-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "backfill": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": 0.5
+          },
+          "spread": 1.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -14.5
+        },
+        {
+          "date": "2025-12-30",
+          "opponent": "Man United",
+          "homeAway": "away",
+          "score": "1-1",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "backfill": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": 1.5
+          },
+          "spread": 1.5,
+          "netPerformance": 1.5,
+          "cumulativeNetPerformance": -13.0
+        },
+        {
+          "date": "2026-01-03",
+          "opponent": "West Ham",
+          "homeAway": "home",
+          "score": "3-0",
+          "result": "W",
+          "spreadsByBookmaker": {
+            "backfill": 0.0
+          },
+          "netPerformanceByBookmaker": {
+            "backfill": 3.0
+          },
+          "spread": 0.0,
+          "netPerformance": 3.0,
+          "cumulativeNetPerformance": -10.0
+        },
+        {
+          "date": "2026-01-07",
+          "opponent": "Everton",
+          "homeAway": "away",
+          "score": "1-1",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "matchbook": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "matchbook": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -9.5
+        },
+        {
+          "date": "2026-01-18",
+          "opponent": "Newcastle",
+          "homeAway": "home",
+          "score": "0-0",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "matchbook": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "matchbook": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -9.0
+        },
+        {
+          "date": "2026-01-24",
+          "opponent": "Man City",
+          "homeAway": "away",
+          "score": "0-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "matchbook": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "matchbook": -0.5
+          },
+          "spread": 1.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": -9.5
+        },
+        {
+          "date": "2026-01-31",
+          "opponent": "Bournemouth",
+          "homeAway": "home",
+          "score": "0-2",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "matchbook": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "matchbook": -1.5
+          },
+          "spread": 0.5,
+          "netPerformance": -1.5,
+          "cumulativeNetPerformance": -11.0
+        },
+        {
+          "date": "2026-02-07",
+          "opponent": "Chelsea",
+          "homeAway": "home",
+          "score": "1-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "matchbook": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "matchbook": -1.5
+          },
+          "spread": 0.5,
+          "netPerformance": -1.5,
+          "cumulativeNetPerformance": -12.5
+        },
+        {
+          "date": "2026-02-11",
+          "opponent": "Nott'm Forest",
+          "homeAway": "away",
+          "score": "0-0",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -12.0
+        },
+        {
+          "date": "2026-02-18",
+          "opponent": "Arsenal",
+          "homeAway": "home",
+          "score": "2-2",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "spread": 1.5,
+          "netPerformance": 1.5,
+          "cumulativeNetPerformance": -10.5
+        },
+        {
+          "date": "2026-02-22",
+          "opponent": "Crystal Palace",
+          "homeAway": "away",
+          "score": "0-1",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "spread": 0.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": -11.0
+        },
+        {
+          "date": "2026-02-27",
+          "opponent": "Aston Villa",
+          "homeAway": "home",
+          "score": "2-0",
+          "result": "W",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 2.5
+          },
+          "spread": 0.5,
+          "netPerformance": 2.5,
+          "cumulativeNetPerformance": -8.5
+        },
+        {
+          "date": "2026-03-03",
+          "opponent": "Liverpool",
+          "homeAway": "home",
+          "score": "2-1",
+          "result": "W",
+          "spreadsByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 2.5
+          },
+          "spread": 1.5,
+          "netPerformance": 2.5,
+          "cumulativeNetPerformance": -6.0
+        },
+        {
+          "date": "2026-03-16",
+          "opponent": "Brentford",
+          "homeAway": "away",
+          "score": "2-2",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -5.5
+        },
+        {
+          "date": "2026-04-10",
+          "opponent": "West Ham",
+          "homeAway": "away",
+          "score": "0-4",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -3.5
+          },
+          "spread": 0.5,
+          "netPerformance": -3.5,
+          "cumulativeNetPerformance": -9.0
+        },
+        {
+          "date": "2026-04-18",
+          "opponent": "Leeds",
+          "homeAway": "away",
+          "score": "0-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -2.5
+          },
+          "spread": 0.5,
+          "netPerformance": -2.5,
+          "cumulativeNetPerformance": -11.5
+        },
+        {
+          "date": "2026-04-25",
+          "opponent": "Tottenham",
+          "homeAway": "home",
+          "score": "0-1",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -0.5
+          },
+          "spread": 0.5,
+          "netPerformance": -0.5,
+          "cumulativeNetPerformance": -12.0
+        },
+        {
+          "date": "2026-05-02",
+          "opponent": "Sunderland",
+          "homeAway": "home",
+          "score": "1-1",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -11.5
+        },
+        {
+          "date": "2026-05-09",
+          "opponent": "Brighton",
+          "homeAway": "away",
+          "score": "0-3",
+          "result": "L",
+          "spreadsByBookmaker": {
+            "mybookieag": 1.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": -1.5
+          },
+          "spread": 1.5,
+          "netPerformance": -1.5,
+          "cumulativeNetPerformance": -13.0
+        },
+        {
+          "date": "2026-05-17",
+          "opponent": "Fulham",
+          "homeAway": "home",
+          "score": "1-1",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -12.5
+        },
+        {
+          "date": "2026-05-24",
+          "opponent": "Burnley",
+          "homeAway": "away",
+          "score": "1-1",
+          "result": "D",
+          "spreadsByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "netPerformanceByBookmaker": {
+            "mybookieag": 0.5
+          },
+          "spread": 0.5,
+          "netPerformance": 0.5,
+          "cumulativeNetPerformance": -12.0
         }
       ],
       "totalNetPerformance": -12.0,
       "totalNetPerformanceByBookmaker": {
-        "backfill": -2.5,
-        "matchbook": -1.0,
-        "mybookieag": -8.5
+        "backfill": -10.0,
+        "matchbook": -2.5,
+        "mybookieag": 0.5
       },
       "statistics": {
-        "matchesPlayed": 53,
-        "wins": 14,
-        "losses": 25,
-        "draws": 14,
-        "covers": 23,
+        "matchesPlayed": 38,
+        "wins": 3,
+        "losses": 24,
+        "draws": 11,
+        "covers": 18,
         "coversByBookmaker": {
-          "backfill": 9,
-          "matchbook": 3,
-          "mybookieag": 12
+          "backfill": 8,
+          "matchbook": 2,
+          "mybookieag": 8
         },
-        "avgNetPerformance": -0.23,
-        "winRate": 0.264,
-        "coverRate": 0.434,
+        "avgNetPerformance": -0.32,
+        "winRate": 0.079,
+        "coverRate": 0.474,
         "coverRateByBookmaker": {
-          "backfill": 0.17,
-          "matchbook": 0.057,
-          "mybookieag": 0.226
+          "backfill": 0.211,
+          "matchbook": 0.053,
+          "mybookieag": 0.211
         }
       }
     },
@@ -17758,7 +17886,7 @@
     "matchbook",
     "mybookieag"
   ],
-  "correlation": 0.347,
-  "totalMatches": 535,
+  "correlation": 0.352,
+  "totalMatches": 539,
   "teamsTracked": 23
 }
