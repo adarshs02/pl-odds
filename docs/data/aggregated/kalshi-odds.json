@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T20:54:29Z",
+  "lastUpdated": "2026-12-22T18:55:54Z",
   "winnerFutures": [
     {
       "team": "Tottenham",
@@ -113,15 +113,6 @@
   "top4Futures": [],
   "matchOutcomes": [
     {
-      "homeTeam": "Chelsea",
-      "awayTeam": "Aston Villa",
-      "commenceTime": "2026-12-23T20:00:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
-    {
       "homeTeam": "Aston Villa",
       "awayTeam": "Leeds",
       "commenceTime": "2026-12-28T12:30:00Z",
@@ -152,24 +143,6 @@
       "homeTeam": "Ipswich Town",
       "awayTeam": "Brentford",
       "commenceTime": "2026-12-28T15:00:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
-    {
-      "homeTeam": "Tottenham",
-      "awayTeam": "Bournemouth",
-      "commenceTime": "2026-12-28T15:00:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
-    {
-      "homeTeam": "Newcastle",
-      "awayTeam": "Man City",
-      "commenceTime": "2026-12-28T20:00:00Z",
       "homeWinProb": 0.0,
       "drawProb": 0.0,
       "awayWinProb": 0.0,
@@ -332,6 +305,42 @@
       "homeTeam": "Man City",
       "awayTeam": "Tottenham",
       "commenceTime": "2027-01-05T16:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Arsenal",
+      "awayTeam": "Brentford",
+      "commenceTime": "2027-01-07T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Brighton",
+      "awayTeam": "Bournemouth",
+      "commenceTime": "2027-01-07T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Everton",
+      "awayTeam": "Aston Villa",
+      "commenceTime": "2027-01-07T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Sunderland",
+      "awayTeam": "Liverpool",
+      "commenceTime": "2027-01-07T20:15:00Z",
       "homeWinProb": 0.0,
       "drawProb": 0.0,
       "awayWinProb": 0.0,

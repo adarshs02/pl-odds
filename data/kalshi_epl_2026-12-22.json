@@ -1,0 +1,350 @@
+{
+  "fetchedAt": "2026-12-22T18:55:54Z",
+  "winnerFutures": [
+    {
+      "team": "Tottenham",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Sunderland",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Nott'm Forest",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Newcastle",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Man United",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Man City",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Liverpool",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Leeds",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Ipswich Town",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Fulham",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Everton",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Crystal Palace",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Chelsea",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Brighton",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Brentford",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Bournemouth",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Aston Villa",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    },
+    {
+      "team": "Arsenal",
+      "probability": 0.0,
+      "volume": 0,
+      "liquidity": 0
+    }
+  ],
+  "top4Futures": [],
+  "matchOutcomes": [
+    {
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Leeds",
+      "commenceTime": "2026-12-28T12:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Everton",
+      "awayTeam": "Sunderland",
+      "commenceTime": "2026-12-28T15:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Fulham",
+      "awayTeam": "Brighton",
+      "commenceTime": "2026-12-28T15:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Brentford",
+      "commenceTime": "2026-12-28T15:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Man United",
+      "awayTeam": "Nott'm Forest",
+      "commenceTime": "2026-12-29T16:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Arsenal",
+      "commenceTime": "2026-12-29T19:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Tottenham",
+      "awayTeam": "Brighton",
+      "commenceTime": "2026-12-31T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Everton",
+      "awayTeam": "Man City",
+      "commenceTime": "2026-12-31T20:15:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Bournemouth",
+      "commenceTime": "2027-01-01T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Fulham",
+      "awayTeam": "Arsenal",
+      "commenceTime": "2027-01-01T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Man United",
+      "awayTeam": "Sunderland",
+      "commenceTime": "2027-01-01T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Newcastle",
+      "awayTeam": "Nott'm Forest",
+      "commenceTime": "2027-01-01T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Liverpool",
+      "commenceTime": "2027-01-01T20:15:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Chelsea",
+      "commenceTime": "2027-01-01T20:15:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Leeds",
+      "awayTeam": "Everton",
+      "commenceTime": "2027-01-03T20:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Brighton",
+      "awayTeam": "Man United",
+      "commenceTime": "2027-01-04T12:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Arsenal",
+      "awayTeam": "Ipswich Town",
+      "commenceTime": "2027-01-04T15:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Brentford",
+      "awayTeam": "Crystal Palace",
+      "commenceTime": "2027-01-04T15:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Nott'm Forest",
+      "awayTeam": "Fulham",
+      "commenceTime": "2027-01-04T15:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Aston Villa",
+      "commenceTime": "2027-01-04T17:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Chelsea",
+      "awayTeam": "Newcastle",
+      "commenceTime": "2027-01-05T14:00:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Man City",
+      "awayTeam": "Tottenham",
+      "commenceTime": "2027-01-05T16:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Arsenal",
+      "awayTeam": "Brentford",
+      "commenceTime": "2027-01-07T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Brighton",
+      "awayTeam": "Bournemouth",
+      "commenceTime": "2027-01-07T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Everton",
+      "awayTeam": "Aston Villa",
+      "commenceTime": "2027-01-07T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Sunderland",
+      "awayTeam": "Liverpool",
+      "commenceTime": "2027-01-07T20:15:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    }
+  ]
+}
