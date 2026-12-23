@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T02:59:29.314568Z",
+  "lastUpdated": "2026-12-23T18:48:46.543761Z",
   "upcomingMatches": [
     {
       "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
@@ -70,11 +70,6 @@
         "byBookmaker": {
           "mybookieag": 0.5
         }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
       }
     },
     {
@@ -97,11 +92,6 @@
         "byBookmaker": {
           "mybookieag": 0.5
         }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
       }
     },
     {
@@ -124,11 +114,6 @@
         "byBookmaker": {
           "mybookieag": -0.5
         }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
       }
     },
     {

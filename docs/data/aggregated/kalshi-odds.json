@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T18:55:54Z",
+  "lastUpdated": "2026-12-23T18:48:31Z",
   "winnerFutures": [
     {
       "team": "Tottenham",
@@ -116,33 +116,6 @@
       "homeTeam": "Aston Villa",
       "awayTeam": "Leeds",
       "commenceTime": "2026-12-28T12:30:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
-    {
-      "homeTeam": "Everton",
-      "awayTeam": "Sunderland",
-      "commenceTime": "2026-12-28T15:00:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
-    {
-      "homeTeam": "Fulham",
-      "awayTeam": "Brighton",
-      "commenceTime": "2026-12-28T15:00:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
-    {
-      "homeTeam": "Ipswich Town",
-      "awayTeam": "Brentford",
-      "commenceTime": "2026-12-28T15:00:00Z",
       "homeWinProb": 0.0,
       "drawProb": 0.0,
       "awayWinProb": 0.0,
@@ -341,6 +314,33 @@
       "homeTeam": "Sunderland",
       "awayTeam": "Liverpool",
       "commenceTime": "2027-01-07T20:15:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Chelsea",
+      "commenceTime": "2027-01-08T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Fulham",
+      "awayTeam": "Tottenham",
+      "commenceTime": "2027-01-08T19:30:00Z",
+      "homeWinProb": 0.0,
+      "drawProb": 0.0,
+      "awayWinProb": 0.0,
+      "totalVolume": 0
+    },
+    {
+      "homeTeam": "Leeds",
+      "awayTeam": "Man City",
+      "commenceTime": "2027-01-08T20:15:00Z",
       "homeWinProb": 0.0,
       "drawProb": 0.0,
       "awayWinProb": 0.0,
