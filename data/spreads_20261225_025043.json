@@ -1,0 +1,695 @@
+[
+  {
+    "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T12:30:00Z",
+    "home_team": "Aston Villa",
+    "away_team": "Leeds United",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Aston Villa",
+                "price": 2.07,
+                "point": -0.5
+              },
+              {
+                "name": "Leeds United",
+                "price": 1.67,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T15:00:00Z",
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Bournemouth",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Bournemouth",
+                "price": 1.61,
+                "point": 0.5
+              },
+              {
+                "name": "Tottenham Hotspur",
+                "price": 2.18,
+                "point": -0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a9308d139486c3c9767c76add61aada4",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T15:00:00Z",
+    "home_team": "Ipswich Town",
+    "away_team": "Brentford",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Brentford",
+                "price": 1.64,
+                "point": -0.5
+              },
+              {
+                "name": "Ipswich Town",
+                "price": 2.13,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T15:00:00Z",
+    "home_team": "Fulham",
+    "away_team": "Brighton and Hove Albion",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Brighton and Hove Albion",
+                "price": 1.83,
+                "point": -0.5
+              },
+              {
+                "name": "Fulham",
+                "price": 1.88,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7064340b123ba9c9621fc6e531258efa",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T15:00:00Z",
+    "home_team": "Everton",
+    "away_team": "Sunderland",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Everton",
+                "price": 1.81,
+                "point": -0.5
+              },
+              {
+                "name": "Sunderland",
+                "price": 1.89,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "680ffa7384c1137e4ff2049506e55af2",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T17:30:00Z",
+    "home_team": "Hull City",
+    "away_team": "Liverpool",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Hull City",
+                "price": 1.55,
+                "point": 1.5
+              },
+              {
+                "name": "Liverpool",
+                "price": 2.3,
+                "point": -1.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ea74062cacb8d0c5b9267b578f2c63db",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T20:00:00Z",
+    "home_team": "Newcastle United",
+    "away_team": "Manchester City",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Manchester City",
+                "price": 1.83,
+                "point": -0.5
+              },
+              {
+                "name": "Newcastle United",
+                "price": 1.88,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "35e5fdddd98872b3c4efe4a58ce46563",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-27T14:00:00Z",
+    "home_team": "Coventry City",
+    "away_team": "Chelsea",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Chelsea",
+                "price": 1.59,
+                "point": -0.5
+              },
+              {
+                "name": "Coventry City",
+                "price": 2.21,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5b74cd66d034e40568553b0e702b69f1",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-27T16:30:00Z",
+    "home_team": "Manchester United",
+    "away_team": "Nottingham Forest",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Manchester United",
+                "price": 1.98,
+                "point": -0.5
+              },
+              {
+                "name": "Nottingham Forest",
+                "price": 1.74,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "66cb0f1b125af7ca4659af3183762b24",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-27T19:00:00Z",
+    "home_team": "Crystal Palace",
+    "away_team": "Arsenal",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Arsenal",
+                "price": 2.03,
+                "point": -1.5
+              },
+              {
+                "name": "Crystal Palace",
+                "price": 1.7,
+                "point": 1.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7b8e9fbe2e01f6d226912da50200056b",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-29T19:30:00Z",
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Brighton and Hove Albion",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Brighton and Hove Albion",
+                "price": 1.51,
+                "point": 0.5
+              },
+              {
+                "name": "Tottenham Hotspur",
+                "price": 2.39,
+                "point": -0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "11f8dde7b5944d106be79aee8c88f4db",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-29T19:30:00Z",
+    "home_team": "Hull City",
+    "away_team": "Leeds United",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Hull City",
+                "price": 2.04,
+                "point": 0.5
+              },
+              {
+                "name": "Leeds United",
+                "price": 1.7,
+                "point": -0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bcbe960e6a5b39536305f784e72be6c9",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-29T20:15:00Z",
+    "home_team": "Everton",
+    "away_team": "Manchester City",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Everton",
+                "price": 2.14,
+                "point": 0.5
+              },
+              {
+                "name": "Manchester City",
+                "price": 1.63,
+                "point": -0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dd26c58d8d16d61459d2f466db206ed5",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-30T19:30:00Z",
+    "home_team": "Fulham",
+    "away_team": "Arsenal",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Arsenal",
+                "price": 1.56,
+                "point": -0.5
+              },
+              {
+                "name": "Fulham",
+                "price": 2.28,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "614e16c3fea8e90c03ccb61f5f66eea7",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-30T19:30:00Z",
+    "home_team": "Crystal Palace",
+    "away_team": "Bournemouth",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Bournemouth",
+                "price": 1.91,
+                "point": -0.5
+              },
+              {
+                "name": "Crystal Palace",
+                "price": 1.79,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "59173e89b34c91bdb63264dfe7bc8d44",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-30T19:30:00Z",
+    "home_team": "Coventry City",
+    "away_team": "Brentford",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Brentford",
+                "price": 1.81,
+                "point": -0.5
+              },
+              {
+                "name": "Coventry City",
+                "price": 1.9,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f75d58e41afc77de7f5e1fbf892a579d",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-30T19:30:00Z",
+    "home_team": "Manchester United",
+    "away_team": "Sunderland",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Manchester United",
+                "price": 1.58,
+                "point": -0.5
+              },
+              {
+                "name": "Sunderland",
+                "price": 2.23,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7173e037440dfe4d2677523af25d7a9c",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-30T19:30:00Z",
+    "home_team": "Newcastle United",
+    "away_team": "Nottingham Forest",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Newcastle United",
+                "price": 2.04,
+                "point": -0.5
+              },
+              {
+                "name": "Nottingham Forest",
+                "price": 1.7,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3a22512dccf13c475e6592e80fc898e3",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-30T20:15:00Z",
+    "home_team": "Aston Villa",
+    "away_team": "Liverpool",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Aston Villa",
+                "price": 1.56,
+                "point": 0.5
+              },
+              {
+                "name": "Liverpool",
+                "price": 2.27,
+                "point": -0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9c2249676e25040a6e28e430b8067ed3",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-30T20:15:00Z",
+    "home_team": "Ipswich Town",
+    "away_team": "Chelsea",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Chelsea",
+                "price": 1.65,
+                "point": -0.5
+              },
+              {
+                "name": "Ipswich Town",
+                "price": 2.11,
+                "point": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ffc65ae8ead9100f9beb4b2f1733b70f",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2027-01-02T15:00:00Z",
+    "home_team": "Sunderland",
+    "away_team": "Hull City",
+    "bookmakers": [
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-12-25T02:50:00Z",
+        "markets": [
+          {
+            "key": "spreads",
+            "last_update": "2026-12-25T02:50:00Z",
+            "outcomes": [
+              {
+                "name": "Hull City",
+                "price": 1.78,
+                "point": 0.5
+              },
+              {
+                "name": "Sunderland",
+                "price": 1.93,
+                "point": -0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
