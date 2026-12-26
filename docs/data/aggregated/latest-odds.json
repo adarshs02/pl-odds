@@ -1,116 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T02:41:34.310119Z",
+  "lastUpdated": "2026-12-26T17:29:25.124675Z",
   "upcomingMatches": [
-    {
-      "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
-      "commenceTime": "2026-12-26T12:30:00Z",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Leeds",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 2.2,
-        "draw": 3.5,
-        "away": 3.25,
-        "impliedProbHome": 0.455,
-        "impliedProbDraw": 0.286,
-        "impliedProbAway": 0.308
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      }
-    },
-    {
-      "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
-      "commenceTime": "2026-12-26T15:00:00Z",
-      "homeTeam": "Tottenham",
-      "awayTeam": "Bournemouth",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 2.25,
-        "draw": 3.55,
-        "away": 3.1,
-        "impliedProbHome": 0.444,
-        "impliedProbDraw": 0.282,
-        "impliedProbAway": 0.323
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      }
-    },
-    {
-      "id": "a9308d139486c3c9767c76add61aada4",
-      "commenceTime": "2026-12-26T15:00:00Z",
-      "homeTeam": "Ipswich Town",
-      "awayTeam": "Brentford",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 4.6,
-        "draw": 4.2,
-        "away": 1.69,
-        "impliedProbHome": 0.217,
-        "impliedProbDraw": 0.238,
-        "impliedProbAway": 0.592
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      }
-    },
-    {
-      "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
-      "commenceTime": "2026-12-26T15:00:00Z",
-      "homeTeam": "Fulham",
-      "awayTeam": "Brighton",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 4.0,
-        "draw": 3.7,
-        "away": 1.91,
-        "impliedProbHome": 0.25,
-        "impliedProbDraw": 0.27,
-        "impliedProbAway": 0.524
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      }
-    },
-    {
-      "id": "7064340b123ba9c9621fc6e531258efa",
-      "commenceTime": "2026-12-26T15:00:00Z",
-      "homeTeam": "Everton",
-      "awayTeam": "Sunderland",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.87,
-        "draw": 3.45,
-        "away": 4.5,
-        "impliedProbHome": 0.535,
-        "impliedProbDraw": 0.29,
-        "impliedProbAway": 0.222
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      }
-    },
     {
       "id": "680ffa7384c1137e4ff2049506e55af2",
       "commenceTime": "2026-12-26T17:30:00Z",
@@ -497,5 +387,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 20
+  "totalMatches": 15
 }
