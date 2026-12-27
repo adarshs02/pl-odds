@@ -1,55 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T02:05:38.251236Z",
+  "lastUpdated": "2026-12-27T17:53:11.857854Z",
   "upcomingMatches": [
-    {
-      "id": "35e5fdddd98872b3c4efe4a58ce46563",
-      "commenceTime": "2026-12-27T14:00:00Z",
-      "homeTeam": "Coventry City",
-      "awayTeam": "Chelsea",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 4.7,
-        "draw": 4.4,
-        "away": 1.62,
-        "impliedProbHome": 0.213,
-        "impliedProbDraw": 0.227,
-        "impliedProbAway": 0.617
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      }
-    },
-    {
-      "id": "5b74cd66d034e40568553b0e702b69f1",
-      "commenceTime": "2026-12-27T16:30:00Z",
-      "homeTeam": "Man United",
-      "awayTeam": "Nott'm Forest",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 2.0,
-        "draw": 3.7,
-        "away": 3.45,
-        "impliedProbHome": 0.5,
-        "impliedProbDraw": 0.27,
-        "impliedProbAway": 0.29
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
     {
       "id": "66cb0f1b125af7ca4659af3183762b24",
       "commenceTime": "2026-12-27T19:00:00Z",
@@ -343,5 +294,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 13
+  "totalMatches": 11
 }
