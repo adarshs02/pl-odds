@@ -1,50 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T17:29:25.124675Z",
+  "lastUpdated": "2026-12-27T02:05:38.251236Z",
   "upcomingMatches": [
-    {
-      "id": "680ffa7384c1137e4ff2049506e55af2",
-      "commenceTime": "2026-12-26T17:30:00Z",
-      "homeTeam": "Hull City",
-      "awayTeam": "Liverpool",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 5.75,
-        "draw": 4.6,
-        "away": 1.53,
-        "impliedProbHome": 0.174,
-        "impliedProbDraw": 0.217,
-        "impliedProbAway": 0.654
-      },
-      "spread": {
-        "homePoint": 1.5,
-        "awayPoint": -1.5,
-        "byBookmaker": {
-          "mybookieag": 1.5
-        }
-      }
-    },
-    {
-      "id": "ea74062cacb8d0c5b9267b578f2c63db",
-      "commenceTime": "2026-12-26T20:00:00Z",
-      "homeTeam": "Newcastle",
-      "awayTeam": "Man City",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 3.75,
-        "draw": 4.1,
-        "away": 1.87,
-        "impliedProbHome": 0.267,
-        "impliedProbDraw": 0.244,
-        "impliedProbAway": 0.535
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      }
-    },
     {
       "id": "35e5fdddd98872b3c4efe4a58ce46563",
       "commenceTime": "2026-12-27T14:00:00Z",
@@ -136,10 +92,10 @@
         "impliedProbAway": 0.377
       },
       "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
+        "homePoint": 0.5,
+        "awayPoint": -0.5,
         "byBookmaker": {
-          "mybookieag": -0.5
+          "mybookieag": 0.5
         }
       },
       "kalshiOdds": {
@@ -212,10 +168,10 @@
         "impliedProbAway": 0.637
       },
       "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
+        "homePoint": 1.5,
+        "awayPoint": -1.5,
         "byBookmaker": {
-          "mybookieag": 0.5
+          "mybookieag": 1.5
         }
       },
       "kalshiOdds": {
@@ -387,5 +343,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 15
+  "totalMatches": 13
 }

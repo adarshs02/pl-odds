@@ -10938,5 +10938,145 @@
       }
     ],
     "last_update": "2026-12-22T03:27:16Z"
+  },
+  {
+    "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T12:30:00Z",
+    "completed": true,
+    "home_team": "Aston Villa",
+    "away_team": "Leeds United",
+    "scores": [
+      {
+        "name": "Aston Villa",
+        "score": "2"
+      },
+      {
+        "name": "Leeds United",
+        "score": "0"
+      }
+    ],
+    "last_update": "2026-12-27T00:03:14Z"
+  },
+  {
+    "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T15:00:00Z",
+    "completed": true,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Bournemouth",
+    "scores": [
+      {
+        "name": "Tottenham Hotspur",
+        "score": "1"
+      },
+      {
+        "name": "Bournemouth",
+        "score": "0"
+      }
+    ],
+    "last_update": "2026-12-27T00:03:14Z"
+  },
+  {
+    "id": "a9308d139486c3c9767c76add61aada4",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T15:00:00Z",
+    "completed": true,
+    "home_team": "Ipswich Town",
+    "away_team": "Brentford",
+    "scores": [
+      {
+        "name": "Ipswich Town",
+        "score": "0"
+      },
+      {
+        "name": "Brentford",
+        "score": "0"
+      }
+    ],
+    "last_update": "2026-12-27T00:03:14Z"
+  },
+  {
+    "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T15:00:00Z",
+    "completed": true,
+    "home_team": "Fulham",
+    "away_team": "Brighton and Hove Albion",
+    "scores": [
+      {
+        "name": "Fulham",
+        "score": "0"
+      },
+      {
+        "name": "Brighton and Hove Albion",
+        "score": "4"
+      }
+    ],
+    "last_update": "2026-12-27T00:03:14Z"
+  },
+  {
+    "id": "7064340b123ba9c9621fc6e531258efa",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T15:00:00Z",
+    "completed": true,
+    "home_team": "Everton",
+    "away_team": "Sunderland",
+    "scores": [
+      {
+        "name": "Everton",
+        "score": "0"
+      },
+      {
+        "name": "Sunderland",
+        "score": "2"
+      }
+    ],
+    "last_update": "2026-12-27T00:03:14Z"
+  },
+  {
+    "id": "680ffa7384c1137e4ff2049506e55af2",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T17:30:00Z",
+    "completed": true,
+    "home_team": "Hull City",
+    "away_team": "Liverpool",
+    "scores": [
+      {
+        "name": "Hull City",
+        "score": "1"
+      },
+      {
+        "name": "Liverpool",
+        "score": "1"
+      }
+    ],
+    "last_update": "2026-12-27T00:03:14Z"
+  },
+  {
+    "id": "ea74062cacb8d0c5b9267b578f2c63db",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-26T20:00:00Z",
+    "completed": true,
+    "home_team": "Newcastle United",
+    "away_team": "Manchester City",
+    "scores": [
+      {
+        "name": "Newcastle United",
+        "score": "1"
+      },
+      {
+        "name": "Manchester City",
+        "score": "2"
+      }
+    ],
+    "last_update": "2026-12-27T00:03:14Z"
   }
 ]
