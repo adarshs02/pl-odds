@@ -1,33 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T17:53:11.857854Z",
+  "lastUpdated": "2026-12-28T02:29:53.925989Z",
   "upcomingMatches": [
-    {
-      "id": "66cb0f1b125af7ca4659af3183762b24",
-      "commenceTime": "2026-12-27T19:00:00Z",
-      "homeTeam": "Crystal Palace",
-      "awayTeam": "Arsenal",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 6.5,
-        "draw": 4.8,
-        "away": 1.43,
-        "impliedProbHome": 0.154,
-        "impliedProbDraw": 0.208,
-        "impliedProbAway": 0.699
-      },
-      "spread": {
-        "homePoint": 1.5,
-        "awayPoint": -1.5,
-        "byBookmaker": {
-          "mybookieag": 1.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
     {
       "id": "7b8e9fbe2e01f6d226912da50200056b",
       "commenceTime": "2026-12-29T19:30:00Z",
@@ -294,5 +267,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 11
+  "totalMatches": 10
 }
