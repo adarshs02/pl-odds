@@ -1,55 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T04:29:39.022957Z",
+  "lastUpdated": "2026-12-29T19:44:27.802489Z",
   "upcomingMatches": [
-    {
-      "id": "7b8e9fbe2e01f6d226912da50200056b",
-      "commenceTime": "2026-12-29T19:30:00Z",
-      "homeTeam": "Tottenham",
-      "awayTeam": "Brighton",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 2.8,
-        "draw": 3.4,
-        "away": 2.55,
-        "impliedProbHome": 0.357,
-        "impliedProbDraw": 0.294,
-        "impliedProbAway": 0.392
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
-    {
-      "id": "11f8dde7b5944d106be79aee8c88f4db",
-      "commenceTime": "2026-12-29T19:30:00Z",
-      "homeTeam": "Hull City",
-      "awayTeam": "Leeds",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 4.5,
-        "draw": 3.6,
-        "away": 1.83,
-        "impliedProbHome": 0.222,
-        "impliedProbDraw": 0.278,
-        "impliedProbAway": 0.546
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      }
-    },
     {
       "id": "bcbe960e6a5b39536305f784e72be6c9",
       "commenceTime": "2026-12-29T20:15:00Z",
@@ -527,5 +478,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 20
+  "totalMatches": 18
 }
