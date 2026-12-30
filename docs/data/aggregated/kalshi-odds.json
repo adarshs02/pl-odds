@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T19:44:12Z",
+  "lastUpdated": "2026-12-30T19:11:48Z",
   "winnerFutures": [
     {
       "team": "Tottenham",
@@ -112,24 +112,6 @@
   ],
   "top4Futures": [],
   "matchOutcomes": [
-    {
-      "homeTeam": "Tottenham",
-      "awayTeam": "Brighton",
-      "commenceTime": "2026-12-31T19:30:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
-    {
-      "homeTeam": "Everton",
-      "awayTeam": "Man City",
-      "commenceTime": "2026-12-31T20:15:00Z",
-      "homeWinProb": 0.0,
-      "drawProb": 0.0,
-      "awayWinProb": 0.0,
-      "totalVolume": 0
-    },
     {
       "homeTeam": "Crystal Palace",
       "awayTeam": "Bournemouth",
