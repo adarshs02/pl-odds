@@ -1,33 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T19:44:27.802489Z",
+  "lastUpdated": "2026-12-30T03:08:03.742207Z",
   "upcomingMatches": [
-    {
-      "id": "bcbe960e6a5b39536305f784e72be6c9",
-      "commenceTime": "2026-12-29T20:15:00Z",
-      "homeTeam": "Everton",
-      "awayTeam": "Man City",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 5.0,
-        "draw": 4.3,
-        "away": 1.65,
-        "impliedProbHome": 0.2,
-        "impliedProbDraw": 0.233,
-        "impliedProbAway": 0.606
-      },
-      "spread": {
-        "homePoint": 0.5,
-        "awayPoint": -0.5,
-        "byBookmaker": {
-          "mybookieag": 0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
     {
       "id": "dd26c58d8d16d61459d2f466db206ed5",
       "commenceTime": "2026-12-30T19:30:00Z",
@@ -119,10 +92,10 @@
         "impliedProbAway": 0.19
       },
       "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
+        "homePoint": -1.5,
+        "awayPoint": 1.5,
         "byBookmaker": {
-          "mybookieag": -0.5
+          "mybookieag": -1.5
         }
       },
       "kalshiOdds": {
@@ -478,5 +451,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 18
+  "totalMatches": 17
 }
