@@ -1,33 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T19:35:50.727494Z",
+  "lastUpdated": "2027-01-02T02:59:01.515969Z",
   "upcomingMatches": [
-    {
-      "id": "13207f9928ae7f8b9c7649a7cd22d9db",
-      "commenceTime": "2027-01-01T20:00:00Z",
-      "homeTeam": "Leeds",
-      "awayTeam": "Everton",
-      "h2hOdds": {
-        "bookmaker": "DraftKings",
-        "home": 1.83,
-        "draw": 3.55,
-        "away": 4.6,
-        "impliedProbHome": 0.546,
-        "impliedProbDraw": 0.282,
-        "impliedProbAway": 0.217
-      },
-      "spread": {
-        "homePoint": -0.5,
-        "awayPoint": 0.5,
-        "byBookmaker": {
-          "mybookieag": -0.5
-        }
-      },
-      "kalshiOdds": {
-        "homeWinProb": 0.0,
-        "drawProb": 0.0,
-        "awayWinProb": 0.0
-      }
-    },
     {
       "id": "463e4b62d1ce56e5db8c960ad4543782",
       "commenceTime": "2027-01-02T12:30:00Z",
@@ -500,5 +473,5 @@
     "matchbook",
     "mybookieag"
   ],
-  "totalMatches": 19
+  "totalMatches": 18
 }
